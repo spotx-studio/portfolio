@@ -10,8 +10,8 @@
     <!-- fb & Whatsapp -->
 
     <!-- Site Name, Title, and Description to be displayed -->
-    <meta property="og:site_name" content="SH Design Studio">
-    <meta property="og:title" content="SH Design Studio | Website Development & Branding">
+    <meta property="og:site_name" content="Spotx Studio">
+    <meta property="og:title" content="Spotx Studio | UIUX Design &amp; Front-end Development">
     <meta property="og:description" content="This is where we start our design journey. We focus on branding, website UIUX design and development projects.">
 
     <!-- Image to display -->
@@ -29,9 +29,12 @@
     <meta property="og:url" content="http://shdesign.tw">
     
     <!-- Links -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC&amp;text=Entrusted%20by&amp;display=swap">
     <link rel="stylesheet" href="css/general.css">
-    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/spotx.css">
+    <link rel="stylesheet" href="css/home.css">
     
     <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="57x57" href="apple-icon-57x57.png">
@@ -52,7 +55,7 @@
     <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
     <meta name="theme-color" content="#ffffff">
 
-    <title>SH Design Studio</title>
+    <title>Spotx Studio</title>
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DQNH366TFZ"></script>
@@ -65,311 +68,343 @@
     </script>
   
 </head>
+
 <body>
-    <div class="preload">
-        <img src="element/load.gif" alt="loading-gif">
-        <h1>Welcome to SH Design Studio</h1>
-        <p>Good Things Take Time</p>
-    </div>
-    <div class="wrap accomplished">
-        <div class="header">
-            <div class="header-container">
-                <a href="index.html" class="logo-section">
-                    <div class="logo"></div>
-                    <p>SH Design Studio</p>
-                </a>
-                <ul class="nav">
-                    <li><a class="active" href="index.html">/Home</a></li>
-                    <li><a href="graphic/graphic.html">/Brand & Visual</a></li>
-                    <li><a href="web-dev/web-dev.html">/Web Design</a></li>
-                    <li class="lang">
-                        <a id="lang-option" class="active">
-                            <img src="element/icon/lang.svg" alt="language-icon" class="lang-icon">
-                            <p>Eng</p>
-                            <img src="element/icon/lang-dropdown.svg" alt="dropdown-icon" class="dropdown-icon">
-                        </a>
-                        <a id="lang-option" class="inactive" href="chi-index.html">
-                            繁體中文
-                        </a>
-                    </li>
-                </ul>
-                <div class="side-menu-icon"></div>
-            </div>
-        </div>
-        <div class="hero-section">
-            <div class="container">
-                <img src="element/gradient-animation-logo-only.gif" alt="" class="animation">
-                <h1>Together We Create</h1>
-                <p class="description">We build and create meaningful brands and websites from scratch. In the journey, we talk a lot, have fun and celebrate what we accomplished.</p>
-            </div>
-            <div class="box">
-                <a href="web-dev/web-dev.html" class="btn pri">
-                    <img class="icon" alt="arrow">
-                    <img class="website" src="element/icon/website-default.svg" alt="icon">
-                    <p>Website Design</p>
-                </a>
-                <a href="graphic/graphic.html" class="btn sec">
-                    <img class="icon" alt="arrow">
-                    <img class="brand" src="element/icon/branding-default.svg" alt="icon">
-                    <p>Brand & Visual</p>
-                </a>
-            </div>
-            <img class="hero-bg" src="element/picutre/hero-bg.png">
-        </div>
-        <div class="stone-section">
-                <div class="section-title-box">
-                    <h1 class="title">The design I do</h1>
-                    <div class="caption">stones, unique from each other</div>
-                </div>
-                <div class="stone-svg"></div>
-                <div class="style empathetic">
-                    <h2>Empathetic</h2>
-                    <p>Good designs are empathetic to the needs of audience.</p>
-                </div>
-                <div class="style inspiring">
-                    <h2>Inspiring</h2>
-                    <p>Discovering the true beauty of a concept
-                        with great visual realization.</p>
-                </div>
-                <div class="style meaningful">
-                    <h2>Meaningful</h2>
-                    <p>Creating brands with a motivating purpose within the design.</p>
-                </div>
-        </div>
-        <div class="selected-projects">
-            <div class="section-title-box">
-                <h1 class="title">Selected Projects</h1>
-                <div class="caption">some adventures we've been through</div>
-            </div>
-            <div class="project-list">
-                <a class="project prj-1" href="web-dev/zen.html">
-                    <h3>ZEN - Insurance Team</h3>
-                    <p>Customized Web Design & Development</p>
-                    <div class="tag">view details</div>
-                </a>
-                <a class="project prj-2" href="web-dev/caiyi.html">
-                    <h3>Caiyi Clinic</h3>
-                    <p>Cosmetics Clinic Website</p>
-                    <div class="tag">view details</div>
-                </a>
-                <a class="project prj-3" href="web-dev/churchplus.html">
-                    <h3>Church+ App</h3>
-                    <p>Social Media App Re-design</p>
-                    <div class="tag">view details</div>
-                </a>
-                <a class="project prj-4" href="web-dev/uneo.html">
-                    <h3>UNEO - Body Pressure App</h3>
-                    <p>Medical App UI Design</p>
-                    <div class="tag">view details</div>
-                </a>
-            </div>
-        </div>
-        <div class="testimonial-section">
-            <div class="section-title-box">
-                <h1 class="title">Testimonial</h1>
-                <div class="caption">that’s what they said</div>
-            </div>
-            <div class="scroll-container">
-                <div class="scroll-1">
-                    <div class="comment-container">
-                        <div class="comment-box">
-                            <div class="comment">
-                                <h2>Consider and provide advices more than I thought!</h2>
-                                <p>It is very helpful that Gabriel let me understand the circumstances I was facing and providing me more options, ideas and suggestions to make my website works!</p>
-                            </div>
-                            <div class="client">
-                                <img class="profile" src="element/picutre/caiyi-logo.jpeg">
-                                <div class="details">
-                                    <p class="name">Mr. Liu</p>
-                                    <p class="project-type">UIUX Design</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="comment-box">
-                            <div class="comment">
-                                <h2>Execellent communication and extra effort</h2>
-                                <p>It was different. Gabriel worked it out with a well-paced and detailed process in which we could discuss and refind our original plan. It saved us tones of time with early feedbacks.</p>
-                            </div>
-                                <div class="client">
-                                    <img class="profile" src="element/picutre/havppen-logo.png">
-                                    <div class="details">
-                                        <p class="name">Havppen</p>
-                                        <p class="project-type">UIUX Design</p>
-                                    </div>
-                                </div>
-                        </div>
-                        <div class="comment-box">
-                            <div class="comment">
-                                <h2>Passionate and great design advices</h2>
-                                <p>I love this young man. He counters me with constructive ideas and perspectives, it is not usual among designers and most of my cooperation with the younger generation. Great energy and good work!</p>
-                            </div>
-                            <div class="client">
-                                <img class="profile" src="element/picutre/zen-logo.svg">
-                                <div class="details">
-                                    <p class="name">Christopher</p>
-                                    <p class="project-type">ZEN Director</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="comment-container">
-                        <div class="comment-box">
-                            <div class="comment">
-                                <h2>Consider and provide advices more than I thought!</h2>
-                                <p>It is very helpful that Gabriel let me understand the circumstances I was facing and providing me more options, ideas and suggestions to make my website works!</p>
-                            </div>
-                            <div class="client">
-                                <img class="profile" src="element/picutre/caiyi-logo.jpeg">
-                                <div class="details">
-                                    <p class="name">Mr. Liu</p>
-                                    <p class="project-type">UIUX Design</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="comment-box">
-                            <div class="comment">
-                                <h2>Execellent communication and extra effort</h2>
-                                <p>It was different. Gabriel worked it out with a well-paced and detailed process in which we could discuss and refind our original plan. It saved us tones of time with early feedbacks.</p>
-                            </div>
-                                <div class="client">
-                                    <img class="profile" src="element/picutre/havppen-logo.png">
-                                    <div class="details">
-                                        <p class="name">Havppen</p>
-                                        <p class="project-type">UIUX Design</p>
-                                    </div>
-                                </div>
-                        </div>
-                        <div class="comment-box">
-                            <div class="comment">
-                                <h2>Passionate and great design advices</h2>
-                                <p>I love this young man. He counters me with constructive ideas and perspectives, it is not usual among designers and most of my cooperation with the younger generation. Great energy and good work!</p>
-                            </div>
-                            <div class="client">
-                                <img class="profile" src="element/picutre/zen-logo.svg">
-                                <div class="details">
-                                    <p class="name">Christopher</p>
-                                    <p class="project-type">ZEN Director</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="workflow-section">
-                <div class="section-title-box">
-                    <h1 class="title">Workflow</h1>
-                    <div class="caption">our journey</div>
-                </div>
-                <div class="flow-list">
-                    <div class="flow">
-                        <img src="element/icon/icon-01.svg" alt="pin">
-                        <div class="flow-description">
-                            <div class="flow-brief">
-                                <h2>Discovery</h2>
-                                <p>We start the journey by opening a map, search for the locations with hidden treasures and
-                                    stunning attractions. We seek agreements and directions at this stage</p>
-                            </div>
-                            <ul class="flow-details">
-                                <li>Clarifying the general need of the design</li>
-                                <li>Defining the problem and possible design solutions</li>
-                                <li>Discussing any particular preferences</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="flow">
-                        <img src="element/icon/icon-02.svg" alt="direction">
-                        <div class="flow-description">
-                            <div class="flow-brief">
-                                <h2>Concept Development</h2>
-                                <p>We continue our adventure plan with more solid ideas, such as tone, graphic style, design concepts, functionality and  design messages.</p>
-                            </div>
-                            <ul class="flow-details">
-                                <li>Clarifying the general need of the design</li>
-                                <li>Defining the problem and possible design solutions</li>
-                                <li>Discussing any style preferences</li>
-                                <li>Determining the overall design style and tone</li>
-                                <li>Creating moodboards, stylescapes and wireframes as our design blueprint</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="flow">
-                        <img src="element/icon/icon-03.svg" alt="capture">
-                        <div class="flow-description">
-                            <div class="flow-brief">
-                                <h2>Design & Refine</h2>
-                                <p>With confirmed design directions and guides, we jump into the design and adventure! A pretty and balance design draft shall be the final deliverable.</p>
-                            </div>
-                            <ul class="flow-details">
-                                <li>Adding styles and elements to make it pop</li>
-                                <li>Applying a consistent design system over the design</li>
-                                <li>Refining details and making adjustments</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="flow">
-                        <img src="element/icon/icon-04.svg" alt="challenges">
-                        <div class="flow-description">
-                            <div class="flow-brief">
-                                <h2>Development</h2>
-                                <p>With the final design draft on hand, we start making it real on the internet.</p>
-                            </div>
-                            <ul class="flow-details">
-                                <li>Deciding which development tools we are going to use</li>
-                                <li>Setting up website domain and hosting services</li>
-                                <li>Styling the website according to our pretty design draft</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="flow">
-                        <img src="element/icon/icon-05.svg" alt="journey">
-                        <div class="flow-description">
-                            <div class="flow-brief">
-                                <h2>Test & Finailize</h2>
-                                <p>We would go through everything again and see if there are any bugs across devices and operating system. Adjust if there are any, or time to celebrate!</p>
-                            </div>
-                            <ul class="flow-details">
-                                <li>Cross checking the website responsiveness across phone, ipad, and desktop devices</li>
-                                <li>Confirming the content and system maintenance terms</li>
-                                <li>Let's celebrate!</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-        </div>
-        <div class="footer">
-            <ul class="link">
-                <a href="https://www.instagram.com/shh_design_/" target="_blank" class="link-btn ig"></a>
-                <a href="https://www.behance.net/034aa08f/projects" target="_blank" class="link-btn behance"></a>
-                <a href="#" class="link-btn dribble"></a>
-            </ul>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gabriel.chiu.design@gmail.com" target="_blank" class="btn"></a>
-        </div>
-        <div class="overlay"></div>
-        <ul class="side-menu">
-            <a href="index.html" style="border-top: 1.5px solid var(--black-70, #4E4E4E);">
-                <p>Home</p>
-                <div class="arrow"></div>
-            </a>
-            <a href="web-dev/web-dev.html">
-                <p>Web Development</p>
-                <div class="arrow"></div>
-            </a>
-            <a href="graphic/graphic.html">
-                <p>Graphic Design</p>
-                <div class="arrow"></div>
-            </a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="element/spotx/icon/logo.svg" width="32" height="32" alt="">
+        Spotx Studio
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="web-dev/web-dev.html">Works</a></li>
         </ul>
+      </nav>
+      <a class="btn btn--primary btn--icon site-header__contact" href="mailto:gabriel@spotx.studio">
+        Contact
+        <img src="element/spotx/icon/arrow.svg" width="24" height="24" alt="">
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
     </div>
+  </header>
 
-    <!-- javasrcript -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
-    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
-    crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="js/index.js"></script>
-    <script src="js/side-menu.js"></script>
+  <main class="container home" id="main">
+    <section class="hero">
+      <h1 class="hero__title">
+        <span class="line"><span class="visually-hidden">Puzzling</span><span aria-hidden="true"><span style="color: var(--primary-800)">P</span><span style="color: var(--primary-300)">u</span><span style="color: var(--primary-600)">z</span><span style="color: var(--primary-850)">z</span><span style="color: var(--primary-200)">l</span><span style="color: var(--primary-500)">i</span><span style="color: var(--primary-200)">n</span><span style="color: var(--primary-700)">g</span></span> complex</span>
+        <span class="line">ideas into Intuitive designs</span>
+      </h1>
+      <div class="hero__stage">
+        <div class="hero__visual">
+          <!-- TODO: the design uses a video here; swap the still for a muted looping video when the file is available -->
+          <img src="element/spotx/home/hero.webp" width="500" height="500" alt="" fetchpriority="high">
+        </div>
+        <div class="hero__info">
+          <div class="hero__text">
+            <ul class="audience">
+              <li class="is-active">For anyone</li>
+              <li>Partners</li>
+              <li>Recruiters</li>
+            </ul>
+            <p>I’m Gabriel—your design tour guide, turning raw ideas into slick interfaces and pixel-perfect code. No detours, no drama, just smooth sailing.</p>
+          </div>
+          <div class="toolbox">
+            I create with
+            <div class="toolbox__window">
+            <ul class="toolbox__list">
+              <li><img src="element/spotx/icon/tool-figma.webp" width="96" height="144" alt="Figma"></li>
+              <li><img src="element/spotx/icon/tool-html.webp" width="96" height="96" alt="HTML"></li>
+              <li><img src="element/spotx/icon/tool-css.webp" width="96" height="136" alt="CSS"></li>
+              <li><img src="element/spotx/icon/tool-js.webp" width="96" height="96" alt="JavaScript"></li>
+              <li><img src="element/spotx/icon/tool-webflow.webp" width="96" height="60" alt="Webflow"></li>
+              <li><img src="element/spotx/icon/tool-wordpress.webp" width="96" height="96" alt="WordPress"></li>
+              <li><img src="element/spotx/icon/tool-elementor.webp" width="96" height="96" alt="Elementor"></li>
+              <li><img src="element/spotx/icon/tool-figma.webp" width="96" height="144" alt=""></li>
+            </ul>
+            </div>
+          </div>
+        </div>
+        <img class="corner corner--left" src="element/spotx/icon/corner.svg" width="14" height="16" alt="">
+        <img class="corner corner--right" src="element/spotx/icon/corner.svg" width="14" height="16" alt="">
+      </div>
+      <div class="clients">
+        <p class="clients__label">Entrusted by</p>
+        <div class="clients__wall">
+          <div class="clients__group">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="Business Next">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="Momentum">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-youluck" src="element/spotx/home/logo-youluck.webp" width="357" height="239" alt="YouLuck">
+          </div>
+          <div class="clients__group" aria-hidden="true">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-youluck" src="element/spotx/home/logo-youluck.webp" width="357" height="239" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote" id="about">
+      <img class="quote__icon" src="element/spotx/icon/quote.svg" width="40" height="40" alt="">
+      <h2 class="quote__title">The process and stories behind our design matters.</h2>
+      <div class="quote__body">
+        <div class="quote__descs">
+          <div>
+            <h3>We are the creators.</h3>
+            <p>I believe what makes a design valuable is not just how it looks, how much it makes, but what does it mean to us.</p>
+          </div>
+          <div>
+            <h3>Design is a journey.</h3>
+            <p>Well, that’s simple. We create together, we laugh, we exchange ideas and celebrate what we’ve done.</p>
+          </div>
+        </div>
+        <a class="btn btn--secondary" href="web-dev/web-dev.html">Learn more</a>
+      </div>
+    </section>
+
+    <section class="projects" aria-label="Projects">
+      <article class="project">
+        <a class="project__cover" href="web-dev/uext.html" tabindex="-1" aria-hidden="true">
+          <img src="element/spotx/home/project-uext.webp" width="1250" height="938" alt="" loading="lazy">
+        </a>
+        <div class="project__main">
+          <ul class="tags">
+            <li class="tag">Customized Design</li>
+            <li class="tag">Redesign Project</li>
+            <li class="tag">Figma</li>
+          </ul>
+          <h2 class="project__title">UEXT - Exit Bed Alarm System</h2>
+          <dl class="project__info">
+            <div><dt>Client</dt><dd>Acrox Ltd.</dd></div>
+            <div><dt>Role</dt><dd>Lead UIUX, Front-end Developer</dd></div>
+            <div><dt>Time</dt><dd>2024-25</dd></div>
+          </dl>
+          <ul class="project__highlights">
+            <li>
+              <p class="figure">1k+</p>
+              <h3>Nurses &amp; Caregivers assisted</h3>
+              <p>UEXT helped 1000+ nurses to efficiently monitor their patients.</p>
+            </li>
+            <li>
+              <p class="figure">&lt;2</p>
+              <h3>Final Draft Revisions needed</h3>
+              <p>With a comprehensive workflow, we revised once to finalize our design</p>
+            </li>
+          </ul>
+          <a class="btn btn--sm btn--primary" href="web-dev/uext.html" aria-label="View Details: UEXT - Exit Bed Alarm System">View Details</a>
+        </div>
+      </article>
+      <article class="project">
+        <!-- TODO: link to this project's own case study once the page exists -->
+        <a class="project__cover" href="web-dev/web-dev.html" tabindex="-1" aria-hidden="true">
+          <img src="element/spotx/home/project-device-app.webp" width="1250" height="938" alt="" loading="lazy">
+        </a>
+        <div class="project__main">
+          <ul class="tags">
+            <li class="tag">Customized Design</li>
+            <li class="tag">Redesign Project</li>
+            <li class="tag">Figma</li>
+          </ul>
+          <h2 class="project__title">Device Customization App</h2>
+          <dl class="project__info">
+            <div><dt>Client</dt><dd>Acrox Ltd.</dd></div>
+            <div><dt>Role</dt><dd>Lead UIUX, Front-end Developer</dd></div>
+            <div><dt>Time</dt><dd>2024-25</dd></div>
+          </dl>
+          <ul class="project__highlights">
+            <li>
+              <p class="figure">5+</p>
+              <h3>Userflow bugs resolved</h3>
+              <p>We refined and replenished a few key userflows.</p>
+            </li>
+            <li>
+              <p class="figure">20+</p>
+              <h3>Design Elements Unified</h3>
+              <p>With a design system applied, over 20 design components are being visually unified.</p>
+            </li>
+          </ul>
+          <a class="btn btn--sm btn--primary" href="web-dev/web-dev.html" aria-label="View Details: Device Customization App">View Details</a>
+        </div>
+      </article>
+      <article class="project">
+        <!-- TODO: link to this project's own case study once the page exists -->
+        <a class="project__cover" href="web-dev/web-dev.html" tabindex="-1" aria-hidden="true">
+          <img src="element/spotx/home/project-tcoc.webp" width="1250" height="938" alt="" loading="lazy">
+        </a>
+        <div class="project__main">
+          <ul class="tags">
+            <li class="tag">Customized Design</li>
+            <li class="tag">Redesign Project</li>
+            <li class="tag">Figma</li>
+          </ul>
+          <h2 class="project__title">TCOC Official Website</h2>
+          <dl class="project__info">
+            <div><dt>Client</dt><dd>TCOC</dd></div>
+            <div><dt>Role</dt><dd>Lead UIUX, Web Developer</dd></div>
+            <div><dt>Time</dt><dd>2024-25</dd></div>
+          </dl>
+          <ul class="project__highlights">
+            <li>
+              <p class="figure">5+</p>
+              <h3>Userflow bugs resolved</h3>
+              <p>We refined and replenished a few key userflows.</p>
+            </li>
+            <li>
+              <p class="figure">20+</p>
+              <h3>Design Elements Unified</h3>
+              <p>With a design system applied, over 20 design components are being visually unified.</p>
+            </li>
+          </ul>
+          <a class="btn btn--sm btn--primary" href="web-dev/web-dev.html" aria-label="View Details: TCOC Official Website">View Details</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="services" id="services">
+      <h2 class="services__title">Service Details</h2>
+      <p class="services__sub">That’s what we are going to do</p>
+      <div class="packages">
+        <article class="package">
+          <div class="package__offer">
+            <h3 class="tag">BASIC</h3>
+            <p class="package__price">50,000 <small>TWD</small></p>
+            <p class="package__for">Best for start-ups</p>
+            <a class="btn btn--primary" href="mailto:gabriel@spotx.studio" aria-label="Book now! BASIC">Book now!</a>
+          </div>
+          <div class="package__list package__list--check">
+            <p>Includes:</p>
+            <ul>
+              <li>Web Structure Design</li>
+              <li>Template Style Exploration</li>
+              <li>Information Architecture planning</li>
+              <li>3 rounds of revisions for design draft</li>
+              <li>Custom Domain Setup</li>
+              <li>Basic SEO optimization</li>
+              <li>Maintenance Tutorial</li>
+              <li>1-year maintenance support and consultation</li>
+            </ul>
+          </div>
+        </article>
+        <article class="package">
+          <div class="package__offer">
+            <h3 class="tag tag--popular">POPULAR</h3>
+            <p class="package__price">100,000+ <small>TWD</small></p>
+            <p class="package__for">Best for customized design</p>
+            <a class="btn btn--primary" href="mailto:gabriel@spotx.studio" aria-label="Book now! POPULAR">Book now!</a>
+          </div>
+          <div class="package__list">
+            <p>Includes everything in BASIC, plus:</p>
+            <ul>
+              <li>User Mission Analysis</li>
+              <li>Userflow Design</li>
+              <li>Wireframes (3x revision)</li>
+              <li>Full Design Drafts on Figma (3x revision)</li>
+              <li>Custom Icon Design</li>
+              <li>Custom interactive animation design</li>
+            </ul>
+          </div>
+        </article>
+        <article class="package">
+          <div class="package__offer">
+            <h3 class="tag">PREMIUM</h3>
+            <p class="package__price">150,000+ <small>TWD</small></p>
+            <p class="package__for">Best for large-scale projects</p>
+            <a class="btn btn--primary" href="mailto:gabriel@spotx.studio" aria-label="Book now! PREMIUM">Book now!</a>
+          </div>
+          <div class="package__list">
+            <p>Includes everything in BASIC and POPULAR, plus:</p>
+            <ul>
+              <li>User Research</li>
+              <li>Design System for revision and expansion</li>
+              <li>Full Prototype on Figma</li>
+              <li>Usability Testing</li>
+              <li>Custom Front-end Coding</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <p class="services__note">If you are not sure which to choose, we can have a free 30-minute consultation, <a href="mailto:gabriel@spotx.studio">book now</a></p>
+    </section>
+
+    <section class="social" id="contact">
+      <div class="social__heading">
+        <h2 class="social__title">Contact &amp; Social</h2>
+        <p class="social__sub">Follow for more =)</p>
+      </div>
+      <ul class="social__links">
+        <li>
+          <a class="social__link" href="https://www.instagram.com/spotx_studio" target="_blank" rel="noopener">
+            <img src="element/spotx/icon/social-instagram.svg" width="40" height="40" alt="Instagram" loading="lazy">
+            <span>spotx_studio</span>
+            <img src="element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="social__link" href="mailto:gabriel@spotx.studio">
+            <img src="element/spotx/icon/social-gmail.svg" width="40" height="40" alt="Email" loading="lazy">
+            <span>gabriel@spotx.studio</span>
+            <img src="element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="social__link" href="https://www.behance.net/034aa08f" target="_blank" rel="noopener">
+            <img src="element/spotx/icon/social-behance.svg" width="40" height="40" alt="Behance" loading="lazy">
+            <span>spotx.studio</span>
+            <img src="element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <!-- TODO: add the YouTube channel URL (turn this div into a link) -->
+        <li>
+          <div class="social__link">
+            <img src="element/spotx/icon/social-youtube.svg" width="40" height="40" alt="YouTube" loading="lazy">
+            <span>spotx.studio</span>
+            <img src="element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy">2025 <img src="element/spotx/icon/copyright.svg" width="16" height="16" alt="©" loading="lazy"> copyright reserved by Spotx</p>
+      <ul class="site-footer__icons">
+        <li><a href="https://www.instagram.com/spotx_studio" target="_blank" rel="noopener"><img src="element/spotx/icon/footer-instagram.svg" width="24" height="24" alt="Instagram" loading="lazy"></a></li>
+        <!-- TODO: add the YouTube channel URL -->
+        <li><img src="element/spotx/icon/footer-youtube.svg" width="24" height="24" alt="YouTube" loading="lazy"></li>
+        <li><a href="https://wa.me/85290602073" target="_blank" rel="noopener"><img src="element/spotx/icon/footer-whatsapp.svg" width="24" height="24" alt="WhatsApp" loading="lazy"></a></li>
+        <li><a href="https://www.behance.net/034aa08f" target="_blank" rel="noopener" aria-label="Behance"><span class="icon-behance"></span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/spotx.js"></script>
 </body>
-
 </html>
