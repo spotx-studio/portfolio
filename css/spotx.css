@@ -498,7 +498,7 @@ strong {
   }
 
   .social__link {
-    font-size: 16px;
+    font-size: clamp(14px, 2.3vw, 16px);
   }
 
   .social__sub {
@@ -518,6 +518,7 @@ strong {
 
   .social__link {
     padding: 8px 16px;
+    font-size: 16px;
   }
 }
 
