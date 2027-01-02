@@ -185,7 +185,6 @@
 
 .clients__label {
   color: var(--text-subtle);
-  font-family: 'Noto Sans TC', 'Sk-Modernist', sans-serif;
   font-size: 14px;
   letter-spacing: .05em;
   line-height: 20px;
@@ -221,27 +220,27 @@
 .clients__group {
   flex: none;
   display: flex;
-  gap: 48px;
-  padding-right: 48px;
+  align-items: center;
+  gap: 64px;
+  height: 40px;
+  padding-right: 64px;
   animation: clients 60s linear infinite;
 }
 
+/* the files are white silhouettes, toned down to one shared grey here */
 .clients__group img {
   flex: none;
   width: auto;
-  height: 40px;
   max-width: none;
+  opacity: .18;
 }
 
-.clients__group .logo-business-next {
-  width: 111px;
-  object-fit: cover;
-}
-
-.clients__group .logo-youluck {
-  opacity: .35;
-  filter: grayscale(1);
-}
+.clients__group .logo-zero-one { height: 23px; }
+.clients__group .logo-moea { height: 33px; }
+.clients__group .logo-c360 { height: 32px; }
+.clients__group .logo-acrox { height: 38px; }
+.clients__group .logo-uneo { height: 14px; }
+.clients__group .logo-cwma { height: 36px; }
 
 @keyframes clients {
   to { transform: translateX(-100%); }
