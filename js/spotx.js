@@ -63,7 +63,7 @@
     });
   }
 
-  /* ---------- tabs: audience on home, our approach on the case study ---------- */
+  /* ---------- tabs: our approach ---------- */
   document.querySelectorAll('[data-tabs]').forEach(function (list) {
     var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
 
@@ -89,15 +89,6 @@
       });
     });
   });
-
-  /* ---------- hero animation: keep the still when motion is reduced ---------- */
-  var heroVideo = document.querySelector('.hero__visual video');
-
-  if (heroVideo && reducedMotion.matches) {
-    heroVideo.autoplay = false;
-    heroVideo.pause();
-    heroVideo.load();
-  }
 
   /* ---------- custom cursor, mouse only ---------- */
   if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
