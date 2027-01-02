@@ -81,32 +81,30 @@
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="web-dev/web-dev.html">Works</a></li>
+          <li><a href="https://spotx.studio/about/">About</a></li>
+          <li><a href="https://spotx.studio/case/">Works</a></li>
+          <li><a href="https://spotx.studio/contact/">Contact</a></li>
         </ul>
       </nav>
       <div class="site-header__actions">
         <div class="lang">
           <button class="lang__toggle" type="button" aria-label="Language: English" aria-expanded="false" aria-controls="lang-menu">
-            <span class="lang__icon" aria-hidden="true"></span>
-            <span>Eng</span>
-            <span class="lang__chevron" aria-hidden="true"></span>
+            <img src="element/spotx/icon/lang.svg" width="16" height="16" alt="">
+            <span>EN</span>
           </button>
           <ul class="lang__menu" id="lang-menu">
-            <li><a href="index.html" lang="en" aria-current="true">English</a></li>
+            <li><a href="index.html" lang="en">English</a></li>
             <li><a href="zh/index.html" lang="zh-Hant">繁體中文</a></li>
           </ul>
         </div>
-        <a class="btn btn--primary btn--icon site-header__contact" href="mailto:gabriel@spotx.studio">
-          Contact
-          <img src="element/spotx/icon/arrow.svg" width="24" height="24" alt="">
-        </a>
+        <a class="btn btn--primary site-header__contact" href="https://spotx.studio/contact/">Let’s Chat</a>
         <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-          <span></span><span></span>
+          <img src="element/spotx/icon/hamburger.svg" width="36" height="36" alt="">
         </button>
       </div>
     </div>
   </header>
+  <div class="menu-overlay"></div>
 
   <main class="container home" id="main">
     <section class="hero">
@@ -117,6 +115,7 @@
       <div class="hero__stage">
         <div class="hero__visual">
           <video autoplay muted loop playsinline width="500" height="500" poster="element/spotx/home/hero.webp" aria-hidden="true">
+            <source src="element/spotx/home/hero.webm" type="video/webm">
             <source src="element/spotx/home/hero.mp4" type="video/mp4">
           </video>
         </div>
@@ -201,7 +200,7 @@
             <p>Well, that’s simple. We create together, we laugh, we exchange ideas and celebrate what we’ve done.</p>
           </div>
         </div>
-        <a class="btn btn--secondary" href="web-dev/web-dev.html">Learn more</a>
+        <a class="btn btn--secondary" href="https://spotx.studio/about/">Learn more</a>
       </div>
     </section>
 
@@ -234,12 +233,12 @@
               <p>With a comprehensive workflow, we revised once to finalize our design</p>
             </li>
           </ul>
-          <a class="btn btn--sm btn--primary" href="web-dev/uext.html" aria-label="View Details: UEXT - Exit Bed Alarm System">View Details</a>
+          <a class="btn btn--primary" href="web-dev/uext.html" aria-label="View Details: UEXT - Exit Bed Alarm System">View Details</a>
         </div>
       </article>
       <article class="project">
         <!-- TODO: link to this project's own case study once the page exists -->
-        <a class="project__cover" href="web-dev/web-dev.html" tabindex="-1" aria-hidden="true">
+        <a class="project__cover" href="https://spotx.studio/case/acrox/" tabindex="-1" aria-hidden="true">
           <img src="element/spotx/home/project-device-app.webp" width="1250" height="938" alt="" loading="lazy">
         </a>
         <div class="project__main">
@@ -266,12 +265,12 @@
               <p>With a design system applied, over 20 design components are being visually unified.</p>
             </li>
           </ul>
-          <a class="btn btn--sm btn--primary" href="web-dev/web-dev.html" aria-label="View Details: Device Customization App">View Details</a>
+          <a class="btn btn--primary" href="https://spotx.studio/case/acrox/" aria-label="View Details: Device Customization App">View Details</a>
         </div>
       </article>
       <article class="project">
         <!-- TODO: link to this project's own case study once the page exists -->
-        <a class="project__cover" href="web-dev/web-dev.html" tabindex="-1" aria-hidden="true">
+        <a class="project__cover" href="https://spotx.studio/case/tcoc/" tabindex="-1" aria-hidden="true">
           <img src="element/spotx/home/project-tcoc.webp" width="1250" height="938" alt="" loading="lazy">
         </a>
         <div class="project__main">
@@ -298,7 +297,7 @@
               <p>With a design system applied, over 20 design components are being visually unified.</p>
             </li>
           </ul>
-          <a class="btn btn--sm btn--primary" href="web-dev/web-dev.html" aria-label="View Details: TCOC Official Website">View Details</a>
+          <a class="btn btn--primary" href="https://spotx.studio/case/tcoc/" aria-label="View Details: TCOC Official Website">View Details</a>
         </div>
       </article>
     </section>
@@ -372,27 +371,13 @@
     <section class="social" id="contact">
       <div class="social__heading">
         <h2 class="social__title">Contact &amp; Social</h2>
-        <p class="social__sub">Follow for more =)</p>
+        <p class="social__sub">Grab a coffee with me, or follow my daily ramblings =)</p>
       </div>
       <ul class="social__links">
         <li>
           <a class="social__link" href="https://www.instagram.com/spotx_studio" target="_blank" rel="noopener">
             <img src="element/spotx/icon/social-instagram.svg" width="40" height="40" alt="Instagram" loading="lazy">
             <span>spotx_studio</span>
-            <img src="element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
-          </a>
-        </li>
-        <li>
-          <a class="social__link" href="mailto:gabriel@spotx.studio">
-            <img src="element/spotx/icon/social-gmail.svg" width="40" height="40" alt="Email" loading="lazy">
-            <span>gabriel@spotx.studio</span>
-            <img src="element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
-          </a>
-        </li>
-        <li>
-          <a class="social__link" href="https://www.behance.net/034aa08f" target="_blank" rel="noopener">
-            <img src="element/spotx/icon/social-behance.svg" width="40" height="40" alt="Behance" loading="lazy">
-            <span>spotx.studio</span>
             <img src="element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
           </a>
         </li>
@@ -404,21 +389,26 @@
             <img src="element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
           </div>
         </li>
+        <li>
+          <a class="social__link" href="https://www.behance.net/034aa08f" target="_blank" rel="noopener">
+            <img src="element/spotx/icon/social-behance.svg" width="40" height="40" alt="Behance" loading="lazy">
+            <span>spotx.studio</span>
+            <img src="element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="social__link" href="mailto:gabriel@spotx.studio">
+            <img src="element/spotx/icon/social-gmail.svg" width="40" height="40" alt="Email" loading="lazy">
+            <span>gabriel@spotx.studio</span>
+            <img src="element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
       </ul>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container site-footer__inner">
-      <p class="site-footer__copy">2025 <img src="element/spotx/icon/copyright.svg" width="16" height="16" alt="©" loading="lazy"> copyright reserved by Spotx</p>
-      <ul class="site-footer__icons">
-        <li><a href="https://www.instagram.com/spotx_studio" target="_blank" rel="noopener"><img src="element/spotx/icon/footer-instagram.svg" width="24" height="24" alt="Instagram" loading="lazy"></a></li>
-        <!-- TODO: add the YouTube channel URL -->
-        <li><img src="element/spotx/icon/footer-youtube.svg" width="24" height="24" alt="YouTube" loading="lazy"></li>
-        <li><a href="https://wa.me/85290602073" target="_blank" rel="noopener"><img src="element/spotx/icon/footer-whatsapp.svg" width="24" height="24" alt="WhatsApp" loading="lazy"></a></li>
-        <li><a href="https://www.behance.net/034aa08f" target="_blank" rel="noopener" aria-label="Behance"><span class="icon-behance"></span></a></li>
-      </ul>
-    </div>
+    <p class="container">2025 © Copyright reserved by Spotx Studio</p>
   </footer>
 
   <script src="js/spotx.js"></script>

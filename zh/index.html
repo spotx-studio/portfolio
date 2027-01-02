@@ -81,32 +81,30 @@
       <nav class="site-nav" id="site-nav" aria-label="主選單">
         <ul>
           <li><a href="index.html" aria-current="page">首頁</a></li>
-          <li><a href="#about">關於</a></li>
-          <li><a href="../web-dev/chi/web-dev.html">作品</a></li>
+          <li><a href="https://spotx.studio/zh/about/">關於</a></li>
+          <li><a href="https://spotx.studio/zh/case/">作品</a></li>
+          <li><a href="https://spotx.studio/zh/contact/">聯絡</a></li>
         </ul>
       </nav>
       <div class="site-header__actions">
         <div class="lang">
           <button class="lang__toggle" type="button" aria-label="語言：繁體中文" aria-expanded="false" aria-controls="lang-menu">
-            <span class="lang__icon" aria-hidden="true"></span>
+            <img src="../element/spotx/icon/lang.svg" width="16" height="16" alt="">
             <span>繁中</span>
-            <span class="lang__chevron" aria-hidden="true"></span>
           </button>
           <ul class="lang__menu" id="lang-menu">
             <li><a href="../index.html" lang="en">English</a></li>
             <li><a href="index.html" lang="zh-Hant" aria-current="true">繁體中文</a></li>
           </ul>
         </div>
-        <a class="btn btn--primary btn--icon site-header__contact" href="mailto:gabriel@spotx.studio">
-          聯絡
-          <img src="../element/spotx/icon/arrow.svg" width="24" height="24" alt="">
-        </a>
+        <a class="btn btn--primary site-header__contact" href="https://spotx.studio/zh/contact/">預約諮詢</a>
         <button class="menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav">
-          <span></span><span></span>
+          <img src="../element/spotx/icon/hamburger.svg" width="36" height="36" alt="">
         </button>
       </div>
     </div>
   </header>
+  <div class="menu-overlay"></div>
 
   <main class="container home" id="main">
     <section class="hero">
@@ -117,6 +115,7 @@
       <div class="hero__stage">
         <div class="hero__visual">
           <video autoplay muted loop playsinline width="500" height="500" poster="../element/spotx/home/hero.webp" aria-hidden="true">
+            <source src="../element/spotx/home/hero.webm" type="video/webm">
             <source src="../element/spotx/home/hero.mp4" type="video/mp4">
           </video>
         </div>
@@ -201,7 +200,7 @@
             <p>其實很簡單：一起創作、一起大笑、交換想法，然後慶祝我們完成的一切。</p>
           </div>
         </div>
-        <a class="btn btn--secondary" href="../web-dev/chi/web-dev.html">了解更多</a>
+        <a class="btn btn--secondary" href="https://spotx.studio/zh/about/">了解更多</a>
       </div>
     </section>
 
@@ -234,12 +233,12 @@
               <p>透過完整的工作流程，僅經過一次修正即完成定稿。</p>
             </li>
           </ul>
-          <a class="btn btn--sm btn--primary" href="web-dev/uext.html" aria-label="查看專案：UEXT 離床警報系統">查看專案</a>
+          <a class="btn btn--primary" href="web-dev/uext.html" aria-label="查看專案：UEXT 離床警報系統">查看專案</a>
         </div>
       </article>
       <article class="project">
         <!-- TODO: link to this project's own case study once the page exists -->
-        <a class="project__cover" href="../web-dev/chi/web-dev.html" tabindex="-1" aria-hidden="true">
+        <a class="project__cover" href="https://spotx.studio/zh/case/acrox/" tabindex="-1" aria-hidden="true">
           <img src="../element/spotx/home/project-device-app.webp" width="1250" height="938" alt="" loading="lazy">
         </a>
         <div class="project__main">
@@ -266,12 +265,12 @@
               <p>導入設計系統後，超過 20 個設計元件有了一致的視覺。</p>
             </li>
           </ul>
-          <a class="btn btn--sm btn--primary" href="../web-dev/chi/web-dev.html" aria-label="查看專案：裝置客製化 App">查看專案</a>
+          <a class="btn btn--primary" href="https://spotx.studio/zh/case/acrox/" aria-label="查看專案：裝置客製化 App">查看專案</a>
         </div>
       </article>
       <article class="project">
         <!-- TODO: link to this project's own case study once the page exists -->
-        <a class="project__cover" href="../web-dev/chi/web-dev.html" tabindex="-1" aria-hidden="true">
+        <a class="project__cover" href="https://spotx.studio/zh/case/tcoc/" tabindex="-1" aria-hidden="true">
           <img src="../element/spotx/home/project-tcoc.webp" width="1250" height="938" alt="" loading="lazy">
         </a>
         <div class="project__main">
@@ -298,7 +297,7 @@
               <p>導入設計系統後，超過 20 個設計元件有了一致的視覺。</p>
             </li>
           </ul>
-          <a class="btn btn--sm btn--primary" href="../web-dev/chi/web-dev.html" aria-label="查看專案：TCOC 官方網站">查看專案</a>
+          <a class="btn btn--primary" href="https://spotx.studio/zh/case/tcoc/" aria-label="查看專案：TCOC 官方網站">查看專案</a>
         </div>
       </article>
     </section>
@@ -372,27 +371,13 @@
     <section class="social" id="contact">
       <div class="social__heading">
         <h2 class="social__title">聯絡與社群</h2>
-        <p class="social__sub">追蹤我的最新動態 =)</p>
+        <p class="social__sub">來找我喝杯咖啡，或追蹤我的日常廢文 =)</p>
       </div>
       <ul class="social__links">
         <li>
           <a class="social__link" href="https://www.instagram.com/spotx_studio" target="_blank" rel="noopener">
             <img src="../element/spotx/icon/social-instagram.svg" width="40" height="40" alt="Instagram" loading="lazy">
             <span>spotx_studio</span>
-            <img src="../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
-          </a>
-        </li>
-        <li>
-          <a class="social__link" href="mailto:gabriel@spotx.studio">
-            <img src="../element/spotx/icon/social-gmail.svg" width="40" height="40" alt="Email" loading="lazy">
-            <span>gabriel@spotx.studio</span>
-            <img src="../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
-          </a>
-        </li>
-        <li>
-          <a class="social__link" href="https://www.behance.net/034aa08f" target="_blank" rel="noopener">
-            <img src="../element/spotx/icon/social-behance.svg" width="40" height="40" alt="Behance" loading="lazy">
-            <span>spotx.studio</span>
             <img src="../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
           </a>
         </li>
@@ -404,21 +389,26 @@
             <img src="../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
           </div>
         </li>
+        <li>
+          <a class="social__link" href="https://www.behance.net/034aa08f" target="_blank" rel="noopener">
+            <img src="../element/spotx/icon/social-behance.svg" width="40" height="40" alt="Behance" loading="lazy">
+            <span>spotx.studio</span>
+            <img src="../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="social__link" href="mailto:gabriel@spotx.studio">
+            <img src="../element/spotx/icon/social-gmail.svg" width="40" height="40" alt="Email" loading="lazy">
+            <span>gabriel@spotx.studio</span>
+            <img src="../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
       </ul>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container site-footer__inner">
-      <p class="site-footer__copy">2025 <img src="../element/spotx/icon/copyright.svg" width="16" height="16" alt="©" loading="lazy"> Spotx Studio 版權所有</p>
-      <ul class="site-footer__icons">
-        <li><a href="https://www.instagram.com/spotx_studio" target="_blank" rel="noopener"><img src="../element/spotx/icon/footer-instagram.svg" width="24" height="24" alt="Instagram" loading="lazy"></a></li>
-        <!-- TODO: add the YouTube channel URL -->
-        <li><img src="../element/spotx/icon/footer-youtube.svg" width="24" height="24" alt="YouTube" loading="lazy"></li>
-        <li><a href="https://wa.me/85290602073" target="_blank" rel="noopener"><img src="../element/spotx/icon/footer-whatsapp.svg" width="24" height="24" alt="WhatsApp" loading="lazy"></a></li>
-        <li><a href="https://www.behance.net/034aa08f" target="_blank" rel="noopener" aria-label="Behance"><span class="icon-behance"></span></a></li>
-      </ul>
-    </div>
+    <p class="container">2025 © Spotx Studio 版權所有</p>
   </footer>
 
   <script src="../js/spotx.js"></script>

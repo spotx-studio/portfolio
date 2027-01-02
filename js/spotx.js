@@ -23,6 +23,10 @@
       if (event.target.closest('a')) setMenu(false);
     });
 
+    document.querySelector('.menu-overlay').addEventListener('click', function () {
+      setMenu(false);
+    });
+
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape' && document.body.classList.contains('menu-open')) {
         setMenu(false);
@@ -30,7 +34,7 @@
       }
     });
 
-    window.matchMedia('(min-width: 900px)').addEventListener('change', function (event) {
+    window.matchMedia('(min-width: 1025px)').addEventListener('change', function (event) {
       if (event.matches) setMenu(false);
     });
   }
