@@ -1,0 +1,648 @@
+/* ==========================================================================
+   Spotx Studio – design tokens and shared layout (header, menu, buttons,
+   contact & social, footer). Fonts and reset come from general.css.
+
+   Layouts:  desktop >= 1200 | 1024 frame 900-1199 | 768 frame 591-899 | 414 frame <= 590
+   ========================================================================== */
+
+:root {
+  /* colour */
+  --primary-200: #e9fd99;
+  --primary-300: #defb66;
+  --primary-500: #c8f900;
+  --primary-600: #a0c700;
+  --primary-700: #789500;
+  --primary-800: #506400;
+  --primary-850: #3c4b00;
+  --primary-900: #283200;
+  --secondary-50: #f2f2f2;
+  --secondary-100: #e6e6e6;
+  --secondary-200: #ccc;
+  --secondary-300: #b3b3b3;
+  --secondary-400: #999;
+  --secondary-500: #808080;
+  --secondary-600: #666;
+  --secondary-700: #4d4d4d;
+  --secondary-800: #333;
+  --secondary-850: #262626;
+  --secondary-900: #1a1a1a;
+  --secondary-950: #0d0d0d;
+  --text-brand: #effdb3;
+  --text-subtle: #939393;
+
+  /* spacing */
+  --page-margin: 48px;
+  --gap-section: 144px;
+  --gap-group: 32px;
+  --gap-block: 56px;
+  --gap-element: 12px;
+
+  /* type */
+  --display-hero: 96px;
+  --display-2: 60px;
+  --h1: 48px;
+  --h2: 40px;
+  --h3: 32px;
+  --h4: 24px;
+  --subtitle: 20px;
+  --body: 18px;
+  --body-sm: 16px;
+  --caption: 14px;
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --page-margin: 32px;
+    --gap-section: 80px;
+    --gap-group: 24px;
+    --gap-block: 40px;
+    --display-hero: 72px;
+    --display-2: 48px;
+    --h1: 40px;
+    --h2: 32px;
+    --h3: 24px;
+    --h4: 20px;
+    --subtitle: 18px;
+    --body: 16px;
+    --body-sm: 14px;
+    --caption: 12px;
+  }
+}
+
+@media (max-width: 899px) {
+  :root {
+    --page-margin: 24px;
+    --gap-section: 64px;
+    --gap-group: 20px;
+    --gap-block: 32px;
+    --gap-element: 8px;
+    --display-hero: 56px;
+    --display-2: 40px;
+    --h1: 32px;
+    --h2: 24px;
+    --h3: 20px;
+    --h4: 18px;
+  }
+}
+
+@media (max-width: 590px) {
+  :root {
+    --page-margin: 16px;
+    --gap-section: 80px;
+    --gap-group: 16px;
+    --gap-block: 24px;
+    --display-hero: 40px;
+    --display-2: 36px;
+    --subtitle: 16px;
+  }
+}
+
+/* --------------------------------- base --------------------------------- */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background: var(--secondary-900);
+  color: var(--secondary-50);
+  font-family: 'Sk-Modernist', 'Noto Sans TC', sans-serif;
+  font-size: var(--body);
+  line-height: 1.4;
+  overflow-wrap: break-word;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+strong {
+  font-weight: bold;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary-500);
+  outline-offset: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: calc(1344px + 2 * var(--page-margin));
+  margin: 0 auto;
+  padding: 0 var(--page-margin);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: var(--page-margin);
+  z-index: 30;
+  padding: 12px 24px;
+  background: var(--primary-800);
+  color: var(--primary-200);
+}
+
+.skip-link:focus {
+  top: 8px;
+}
+
+/* Chinese can break after any character, so keep headings in even lines */
+:lang(zh) :is(h1, h2, h3) {
+  text-wrap: balance;
+}
+
+:lang(zh) :is(h1, h2) .line {
+  display: block;
+}
+
+/* -------------------------------- buttons ------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 2px;
+  font-size: 16px;
+  line-height: 1.4;
+  white-space: nowrap;
+  transition: background-color .3s, color .3s;
+}
+
+.btn--primary {
+  background: var(--primary-800);
+  color: var(--primary-200);
+}
+
+.btn--secondary {
+  background: var(--secondary-800);
+  color: var(--secondary-200);
+}
+
+@media (hover: hover) {
+  .btn--primary:hover {
+    background: var(--primary-600);
+    color: var(--primary-850);
+  }
+
+  .btn--secondary:hover {
+    background: var(--secondary-700);
+    color: var(--secondary-100);
+  }
+}
+
+.btn--primary:active {
+  background: var(--primary-900);
+  color: var(--primary-500);
+}
+
+.btn--secondary:active {
+  background: var(--secondary-200);
+  color: var(--secondary-850);
+}
+
+/* -------------------------------- header -------------------------------- */
+
+/* Header, side menu, language switch, buttons, contact rows, footer and cursor
+   follow the live site, including its 1025px and 769px breakpoints. */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--secondary-900);
+  border-bottom: 1px solid var(--secondary-800);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--secondary-50);
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 32px;
+  white-space: nowrap;
+}
+
+.site-nav ul {
+  display: flex;
+  gap: 24px;
+}
+
+.site-nav a {
+  display: block;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+  color: var(--secondary-500);
+  font-size: 16px;
+  line-height: 24px;
+  transition: color .3s ease-out, border-color .3s ease-out;
+}
+
+.site-nav a:hover {
+  border-color: var(--secondary-700);
+  color: var(--secondary-300);
+}
+
+.site-nav a[aria-current] {
+  border-color: var(--primary-500);
+  color: var(--secondary-50);
+}
+
+.site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* language switch */
+.lang {
+  position: relative;
+}
+
+.lang__toggle {
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 2px;
+  background: var(--secondary-800);
+  color: var(--secondary-50);
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .15s ease-in-out;
+}
+
+.lang__toggle img {
+  margin-right: 8px;
+}
+
+.lang__toggle::after {
+  content: '';
+  margin-left: 8px;
+  border: 4px solid transparent;
+  border-top-color: var(--secondary-200);
+  border-bottom: 0;
+}
+
+.lang__toggle:hover {
+  background: var(--secondary-700);
+}
+
+.lang__toggle[aria-expanded="true"] {
+  background: var(--secondary-200);
+  color: var(--secondary-850);
+}
+
+.lang__toggle[aria-expanded="true"]::after {
+  border-top-color: var(--secondary-850);
+}
+
+.lang__menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  min-width: 100px;
+  padding: 8px 0;
+  border: 1px solid var(--secondary-800);
+  border-radius: 6px;
+  background: var(--secondary-900);
+}
+
+.lang__toggle[aria-expanded="true"] + .lang__menu {
+  display: block;
+}
+
+.lang__menu a {
+  display: block;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--secondary-800);
+  color: var(--secondary-200);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.lang__menu a:hover {
+  background: #f8f9fa;
+  color: #212529;
+}
+
+.lang__menu a[aria-current] {
+  background: var(--primary-500);
+  color: #fff;
+}
+
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  padding: 4px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+@media (max-width: 1199px) {
+  .lang__toggle {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .site-header__inner {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .site-header__contact {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  /* the same nav drops down as the side menu */
+  .site-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: 0;
+    padding: 0 12px;
+    background: var(--secondary-850);
+    overflow: hidden;
+    visibility: hidden;
+    transition: height .3s ease-out, visibility 0s .3s;
+  }
+
+  .menu-open .site-nav {
+    height: 292px;
+    visibility: visible;
+    transition: height .3s ease-out;
+  }
+
+  .site-nav ul {
+    display: block;
+  }
+
+  .site-nav a,
+  .site-nav a:hover,
+  .site-nav a[aria-current] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px;
+    border-bottom: 1px solid var(--secondary-800);
+    color: var(--secondary-50);
+    font-size: 18px;
+    font-weight: 300;
+  }
+
+  .site-nav a::after {
+    content: '';
+    width: 24px;
+    height: 24px;
+    background: url(../element/spotx/icon/arrow-grey.svg) center / contain no-repeat;
+  }
+
+  .menu-open .menu-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 19;
+    background: rgba(0, 0, 0, .4);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+  }
+}
+
+@media (max-width: 768px) {
+  .brand {
+    font-size: 18px;
+  }
+
+  .lang__toggle img {
+    display: none;
+  }
+}
+
+/* ---------------------------- contact & social --------------------------- */
+
+.social {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.social__heading {
+  flex: 0 0 309px;
+}
+
+.social__title {
+  font-size: var(--h2);
+  font-weight: bold;
+  line-height: 1.25;
+  color: var(--secondary-50);
+}
+
+.social__sub {
+  margin-top: 8px;
+  color: var(--secondary-200);
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.social__links {
+  flex: 0 1 889px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 21px;
+}
+
+.social__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 100%;
+  padding: 16px;
+  border-radius: 2px;
+  background: var(--secondary-850);
+  color: var(--secondary-200);
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.social__link:hover {
+  background: var(--secondary-800);
+  color: var(--secondary-100);
+}
+
+.social__link span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.social__link img {
+  flex: none;
+}
+
+@media (max-width: 1199px) {
+  .social__heading {
+    flex-basis: 260px;
+  }
+
+  .social__sub {
+    font-size: 16px;
+  }
+
+  .social__link img:first-child {
+    width: 32px;
+    height: 32px;
+  }
+
+  .social__link {
+    gap: 8px;
+    font-size: clamp(14px, 1.56vw, 16px);
+  }
+}
+
+@media (max-width: 899px) {
+  .social {
+    display: block;
+  }
+
+  .social__link img:first-child {
+    width: 24px;
+    height: 24px;
+  }
+
+  .social__link {
+    padding: 16px 12px;
+    font-size: clamp(14px, 2.3vw, 16px);
+  }
+
+  .social__sub {
+    margin-top: 4px;
+  }
+
+  .social__links {
+    margin-top: 16px;
+  }
+}
+
+@media (max-width: 590px) {
+  .social__links {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .social__link {
+    font-size: 16px;
+  }
+}
+
+/* -------------------------------- footer -------------------------------- */
+
+.site-footer {
+  padding: 20px 0;
+  border-top: 1px solid var(--secondary-800);
+  color: var(--secondary-400);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1;
+  text-align: center;
+}
+
+@media (max-width: 1199px) {
+  .site-footer {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ------------------------------ custom cursor ----------------------------- */
+
+/* js/spotx.js adds .has-cursor only when a mouse is in use */
+.has-cursor,
+.has-cursor * {
+  cursor: none !important;
+}
+
+.fake-cursor {
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background: url(../element/spotx/icon/cursor.svg) center / cover no-repeat;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: width .2s, height .2s;
+}
+
+.has-cursor .fake-cursor {
+  opacity: 1;
+}
+
+.fake-cursor.is-hover {
+  width: 32px;
+  height: 32px;
+  mix-blend-mode: difference;
+}

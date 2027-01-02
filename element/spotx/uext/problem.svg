@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="231" height="261" viewBox="0 0 231 261" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1">
+<mask id="stroke0_0_254" fill="white">
+<path d="M81 130.5C81 202.573 62.8675 261 40.5 261C18.1325 261 0 202.573 0 130.5C0 58.4268 18.1325 0 40.5 0C62.8675 0 81 58.4268 81 130.5Z"/>
+</mask>
+<ellipse id="Ellipse 13" cx="40.5" cy="130.5" rx="40.5" ry="130.5" stroke-width="2" stroke="white" mask="url(#stroke0_0_254)"/>
+<mask id="stroke1_0_254" fill="white">
+<path d="M111 130.5C111 202.573 92.8675 261 70.5 261C48.1325 261 30 202.573 30 130.5C30 58.4268 48.1325 0 70.5 0C92.8675 0 111 58.4268 111 130.5Z"/>
+</mask>
+<ellipse id="Ellipse 14" cx="70.5" cy="130.5" rx="40.5" ry="130.5" stroke-width="2" stroke="white" mask="url(#stroke1_0_254)"/>
+<mask id="stroke2_0_254" fill="white">
+<path d="M141 130.5C141 202.573 122.868 261 100.5 261C78.1325 261 60 202.573 60 130.5C60 58.4268 78.1325 0 100.5 0C122.868 0 141 58.4268 141 130.5Z"/>
+</mask>
+<ellipse id="Ellipse 15" cx="100.5" cy="130.5" rx="40.5" ry="130.5" stroke-width="2" stroke="white" mask="url(#stroke2_0_254)"/>
+<mask id="stroke3_0_254" fill="white">
+<path d="M171 130.5C171 202.573 152.868 261 130.5 261C108.132 261 90 202.573 90 130.5C90 58.4268 108.132 0 130.5 0C152.868 0 171 58.4268 171 130.5Z"/>
+</mask>
+<ellipse id="Ellipse 16" cx="130.5" cy="130.5" rx="40.5" ry="130.5" stroke-width="2" stroke="white" mask="url(#stroke3_0_254)"/>
+<mask id="stroke4_0_254" fill="white">
+<path d="M201 130.5C201 202.573 182.868 261 160.5 261C138.132 261 120 202.573 120 130.5C120 58.4268 138.132 0 160.5 0C182.868 0 201 58.4268 201 130.5Z"/>
+</mask>
+<ellipse id="Ellipse 17" cx="160.5" cy="130.5" rx="40.5" ry="130.5" stroke-width="2" stroke="white" mask="url(#stroke4_0_254)"/>
+<mask id="stroke5_0_254" fill="white">
+<path d="M231 130.5C231 202.573 212.868 261 190.5 261C168.132 261 150 202.573 150 130.5C150 58.4268 168.132 0 190.5 0C212.868 0 231 58.4268 231 130.5Z"/>
+</mask>
+<ellipse id="Ellipse 18" cx="190.5" cy="130.5" rx="40.5" ry="130.5" stroke-width="2" stroke="white" mask="url(#stroke5_0_254)"/>
+</g>
+</svg>
