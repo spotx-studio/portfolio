@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- MS Tile - for Microsoft apps-->
+    <meta name="msapplication-TileImage" content="https://shdesign.tw/element/icon/logo-dark.png">    
+
+    <!-- fb & Whatsapp -->
+
+    <!-- Site Name, Title, and Description to be displayed -->
+    <meta property="og:site_name" content="Spotx Studio">
+    <meta property="og:title" content="Spotx Studio | UI/UX 設計與前端開發">
+    <meta property="og:description" content="把複雜難題，變成直覺的好設計。">
+
+    <!-- Image to display -->
+    <meta property="og:image" content="https://shdesign.tw/element/icon/logo-dark.png">
+
+    <!-- No need to change anything here -->
+    <meta property="og:type" content="website" />
+    <meta property="og:image:type" content="image/jpeg">
+
+    <!-- Size of image. Has to be less than 300x300px -->
+    <meta property="og:image:width" content="300">
+    <meta property="og:image:height" content="300">
+
+    <!-- Website to visit when clicked in fb or WhatsApp-->
+    <meta property="og:url" content="http://shdesign.tw">
+    
+    <!-- Links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/spotx.css">
+    <link rel="stylesheet" href="../css/home.css">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="57x57" href="../apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="../apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="../apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="../apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="../apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="../apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="../apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="../apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="../android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="manifest" href="../manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Spotx Studio</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DQNH366TFZ"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-DQNH366TFZ');
+    </script>
+  
+</head>
+
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="../element/spotx/icon/logo.svg" width="32" height="32" alt="">
+        Spotx Studio
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="主選單">
+        <ul>
+          <li><a href="index.html" aria-current="page">首頁</a></li>
+          <li><a href="#about">關於</a></li>
+          <li><a href="../web-dev/chi/web-dev.html">作品</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <div class="lang">
+          <button class="lang__toggle" type="button" aria-label="語言：繁體中文" aria-expanded="false" aria-controls="lang-menu">
+            <span class="lang__icon" aria-hidden="true"></span>
+            <span>繁中</span>
+            <span class="lang__chevron" aria-hidden="true"></span>
+          </button>
+          <ul class="lang__menu" id="lang-menu">
+            <li><a href="../index.html" lang="en">English</a></li>
+            <li><a href="index.html" lang="zh-Hant" aria-current="true">繁體中文</a></li>
+          </ul>
+        </div>
+        <a class="btn btn--primary btn--icon site-header__contact" href="mailto:gabriel@spotx.studio">
+          聯絡
+          <img src="../element/spotx/icon/arrow.svg" width="24" height="24" alt="">
+        </a>
+        <button class="menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container home" id="main">
+    <section class="hero">
+      <h1 class="hero__title">
+        <span class="line"><span class="visually-hidden">拆解</span><span aria-hidden="true"><span style="color: var(--primary-700)">拆</span><span style="color: var(--primary-200)">解</span></span>複雜難題，</span>
+        <span class="line">變成直覺的好設計</span>
+      </h1>
+      <div class="hero__stage">
+        <div class="hero__visual">
+          <video autoplay muted loop playsinline width="500" height="500" poster="../element/spotx/home/hero.webp" aria-hidden="true">
+            <source src="../element/spotx/home/hero.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="hero__info">
+          <div class="hero__text">
+            <div class="audience" role="tablist" aria-label="你是誰" data-tabs>
+              <button type="button" role="tab" id="tab-anyone" aria-controls="panel-anyone" aria-selected="true">給每個人</button>
+              <button type="button" role="tab" id="tab-partners" aria-controls="panel-partners" aria-selected="false" tabindex="-1">給合作夥伴</button>
+              <button type="button" role="tab" id="tab-recruiters" aria-controls="panel-recruiters" aria-selected="false" tabindex="-1">給招募主管</button>
+            </div>
+            <p id="panel-anyone" role="tabpanel" aria-labelledby="tab-anyone">我是 Gabriel，你的設計嚮導，把初步想法變成俐落的介面與像素級精準的程式碼。不繞路、沒有狗血劇情，一路順暢。</p>
+            <p id="panel-partners" role="tabpanel" aria-labelledby="tab-partners" hidden>我在畫第一張草圖時，就把「技術可行性」考慮進去了。幫你省下無效的溝通來回，讓好產品準時上線。</p>
+            <p id="panel-recruiters" role="tabpanel" aria-labelledby="tab-recruiters" hidden>從 UX 策略、DesignOps 到 1:1 對齊前端的 RWD 響應式邏輯，我能獨立產出高品質規範，大幅降低團隊技術債。</p>
+          </div>
+          <div class="toolbox">
+            我的工具
+            <div class="toolbox__window">
+            <ul class="toolbox__list">
+              <li><img src="../element/spotx/icon/tool-figma.webp" width="96" height="144" alt="Figma"></li>
+              <li><img src="../element/spotx/icon/tool-html.webp" width="96" height="96" alt="HTML"></li>
+              <li><img src="../element/spotx/icon/tool-css.webp" width="96" height="136" alt="CSS"></li>
+              <li><img src="../element/spotx/icon/tool-js.webp" width="96" height="96" alt="JavaScript"></li>
+              <li><img src="../element/spotx/icon/tool-webflow.webp" width="96" height="60" alt="Webflow"></li>
+              <li><img src="../element/spotx/icon/tool-wordpress.webp" width="96" height="96" alt="WordPress"></li>
+              <li><img src="../element/spotx/icon/tool-elementor.webp" width="96" height="96" alt="Elementor"></li>
+              <li><img src="../element/spotx/icon/tool-figma.webp" width="96" height="144" alt=""></li>
+            </ul>
+            </div>
+          </div>
+        </div>
+        <img class="corner corner--left" src="../element/spotx/icon/corner.svg" width="14" height="16" alt="">
+        <img class="corner corner--right" src="../element/spotx/icon/corner.svg" width="14" height="16" alt="">
+      </div>
+      <div class="clients">
+        <p class="clients__label">合作客戶</p>
+        <div class="clients__wall">
+          <div class="clients__group">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="數位時代">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="摩曼頓">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-youluck" src="../element/spotx/home/logo-youluck.webp" width="357" height="239" alt="YouLuck">
+          </div>
+          <div class="clients__group" aria-hidden="true">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-business-next" src="../element/spotx/home/logo-business-next.webp" width="480" height="186" alt="">
+            <img src="../element/spotx/home/logo-momentum.webp" width="653" height="125" alt="">
+            <img class="logo-youluck" src="../element/spotx/home/logo-youluck.webp" width="357" height="239" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote" id="about">
+      <img class="quote__icon" src="../element/spotx/icon/quote.svg" width="40" height="40" alt="">
+      <h2 class="quote__title"><span class="line">設計背後的</span><span class="line">過程與故事，</span><span class="line">才是重點。</span></h2>
+      <div class="quote__body">
+        <div class="quote__descs">
+          <div>
+            <h3>我們是創作者</h3>
+            <p>我相信設計的價值不只在於好不好看、賺了多少，更在於它對我們的意義。</p>
+          </div>
+          <div>
+            <h3>設計是一段旅程</h3>
+            <p>其實很簡單：一起創作、一起大笑、交換想法，然後慶祝我們完成的一切。</p>
+          </div>
+        </div>
+        <a class="btn btn--secondary" href="../web-dev/chi/web-dev.html">了解更多</a>
+      </div>
+    </section>
+
+    <section class="projects" aria-label="作品">
+      <article class="project">
+        <a class="project__cover" href="web-dev/uext.html" tabindex="-1" aria-hidden="true">
+          <img src="../element/spotx/home/project-uext.webp" width="1250" height="938" alt="" loading="lazy">
+        </a>
+        <div class="project__main">
+          <ul class="tags">
+            <li class="tag">客製化設計</li>
+            <li class="tag">改版專案</li>
+            <li class="tag">Figma</li>
+          </ul>
+          <h2 class="project__title">UEXT 離床警報系統</h2>
+          <dl class="project__info">
+            <div><dt>客戶</dt><dd>Acrox Ltd.</dd></div>
+            <div><dt>角色</dt><dd>主導 UI/UX、前端開發</dd></div>
+            <div><dt>時間</dt><dd>2024-25</dd></div>
+          </dl>
+          <ul class="project__highlights">
+            <li>
+              <p class="figure">1k+</p>
+              <h3>位護理與照護人員受惠</h3>
+              <p>UEXT 協助超過 1000 位護理人員更有效率地監控病患狀況。</p>
+            </li>
+            <li>
+              <p class="figure">&lt;2</p>
+              <h3>次定稿修正</h3>
+              <p>透過完整的工作流程，僅經過一次修正即完成定稿。</p>
+            </li>
+          </ul>
+          <a class="btn btn--sm btn--primary" href="web-dev/uext.html" aria-label="查看專案：UEXT 離床警報系統">查看專案</a>
+        </div>
+      </article>
+      <article class="project">
+        <!-- TODO: link to this project's own case study once the page exists -->
+        <a class="project__cover" href="../web-dev/chi/web-dev.html" tabindex="-1" aria-hidden="true">
+          <img src="../element/spotx/home/project-device-app.webp" width="1250" height="938" alt="" loading="lazy">
+        </a>
+        <div class="project__main">
+          <ul class="tags">
+            <li class="tag">客製化設計</li>
+            <li class="tag">改版專案</li>
+            <li class="tag">Figma</li>
+          </ul>
+          <h2 class="project__title">裝置客製化 App</h2>
+          <dl class="project__info">
+            <div><dt>客戶</dt><dd>Acrox Ltd.</dd></div>
+            <div><dt>角色</dt><dd>主導 UI/UX、前端開發</dd></div>
+            <div><dt>時間</dt><dd>2024-25</dd></div>
+          </dl>
+          <ul class="project__highlights">
+            <li>
+              <p class="figure">5+</p>
+              <h3>個使用流程問題獲得解決</h3>
+              <p>我們優化並補足了幾個關鍵的使用流程。</p>
+            </li>
+            <li>
+              <p class="figure">20+</p>
+              <h3>個設計元件完成統一</h3>
+              <p>導入設計系統後，超過 20 個設計元件有了一致的視覺。</p>
+            </li>
+          </ul>
+          <a class="btn btn--sm btn--primary" href="../web-dev/chi/web-dev.html" aria-label="查看專案：裝置客製化 App">查看專案</a>
+        </div>
+      </article>
+      <article class="project">
+        <!-- TODO: link to this project's own case study once the page exists -->
+        <a class="project__cover" href="../web-dev/chi/web-dev.html" tabindex="-1" aria-hidden="true">
+          <img src="../element/spotx/home/project-tcoc.webp" width="1250" height="938" alt="" loading="lazy">
+        </a>
+        <div class="project__main">
+          <ul class="tags">
+            <li class="tag">客製化設計</li>
+            <li class="tag">改版專案</li>
+            <li class="tag">Figma</li>
+          </ul>
+          <h2 class="project__title">TCOC 官方網站</h2>
+          <dl class="project__info">
+            <div><dt>客戶</dt><dd>TCOC</dd></div>
+            <div><dt>角色</dt><dd>主導 UI/UX、網頁開發</dd></div>
+            <div><dt>時間</dt><dd>2024-25</dd></div>
+          </dl>
+          <ul class="project__highlights">
+            <li>
+              <p class="figure">5+</p>
+              <h3>個使用流程問題獲得解決</h3>
+              <p>我們優化並補足了幾個關鍵的使用流程。</p>
+            </li>
+            <li>
+              <p class="figure">20+</p>
+              <h3>個設計元件完成統一</h3>
+              <p>導入設計系統後，超過 20 個設計元件有了一致的視覺。</p>
+            </li>
+          </ul>
+          <a class="btn btn--sm btn--primary" href="../web-dev/chi/web-dev.html" aria-label="查看專案：TCOC 官方網站">查看專案</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="services" id="services">
+      <h2 class="services__title">服務方案</h2>
+      <p class="services__sub">我們會為你做這些</p>
+      <div class="packages">
+        <article class="package">
+          <div class="package__offer">
+            <h3 class="tag">基礎方案</h3>
+            <p class="package__price">50,000 <small>TWD</small></p>
+            <p class="package__for">適合初創團隊</p>
+            <a class="btn btn--primary" href="mailto:gabriel@spotx.studio" aria-label="立即預約：基礎方案">立即預約</a>
+          </div>
+          <div class="package__list package__list--check">
+            <p>包含：</p>
+            <ul>
+              <li>網站結構設計</li>
+              <li>版型風格探索</li>
+              <li>資訊架構規劃</li>
+              <li>設計稿 3 次修正</li>
+              <li>自訂網域設定</li>
+              <li>基礎 SEO 優化</li>
+              <li>維護教學</li>
+              <li>一年維護支援與諮詢</li>
+            </ul>
+          </div>
+        </article>
+        <article class="package">
+          <div class="package__offer">
+            <h3 class="tag tag--popular">熱門方案</h3>
+            <p class="package__price">100,000+ <small>TWD</small></p>
+            <p class="package__for">適合需要客製化設計的團隊</p>
+            <a class="btn btn--primary" href="mailto:gabriel@spotx.studio" aria-label="立即預約：熱門方案">立即預約</a>
+          </div>
+          <div class="package__list">
+            <p>包含基礎方案，並升級：</p>
+            <ul>
+              <li>使用者任務分析</li>
+              <li>使用者流程設計</li>
+              <li>線稿 (3 次修正)</li>
+              <li>完整 Figma 設計稿 (3 次修正)</li>
+              <li>客製化圖標設計</li>
+              <li>客製化互動動畫設計</li>
+            </ul>
+          </div>
+        </article>
+        <article class="package">
+          <div class="package__offer">
+            <h3 class="tag">進階方案</h3>
+            <p class="package__price">150,000+ <small>TWD</small></p>
+            <p class="package__for">適合大型專案</p>
+            <a class="btn btn--primary" href="mailto:gabriel@spotx.studio" aria-label="立即預約：進階方案">立即預約</a>
+          </div>
+          <div class="package__list">
+            <p>包含基礎與熱門方案，並涵蓋：</p>
+            <ul>
+              <li>使用者研究</li>
+              <li>可修改、可擴充的設計系統</li>
+              <li>完整 Figma 原型</li>
+              <li>可用性測試</li>
+              <li>客製化前端開發</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <p class="services__note">不確定該選哪個方案？我們提供免費 30 分鐘諮詢， <a href="mailto:gabriel@spotx.studio">立即預約</a></p>
+    </section>
+
+    <section class="social" id="contact">
+      <div class="social__heading">
+        <h2 class="social__title">聯絡與社群</h2>
+        <p class="social__sub">追蹤我的最新動態 =)</p>
+      </div>
+      <ul class="social__links">
+        <li>
+          <a class="social__link" href="https://www.instagram.com/spotx_studio" target="_blank" rel="noopener">
+            <img src="../element/spotx/icon/social-instagram.svg" width="40" height="40" alt="Instagram" loading="lazy">
+            <span>spotx_studio</span>
+            <img src="../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="social__link" href="mailto:gabriel@spotx.studio">
+            <img src="../element/spotx/icon/social-gmail.svg" width="40" height="40" alt="Email" loading="lazy">
+            <span>gabriel@spotx.studio</span>
+            <img src="../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="social__link" href="https://www.behance.net/034aa08f" target="_blank" rel="noopener">
+            <img src="../element/spotx/icon/social-behance.svg" width="40" height="40" alt="Behance" loading="lazy">
+            <span>spotx.studio</span>
+            <img src="../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <!-- TODO: add the YouTube channel URL (turn this div into a link) -->
+        <li>
+          <div class="social__link">
+            <img src="../element/spotx/icon/social-youtube.svg" width="40" height="40" alt="YouTube" loading="lazy">
+            <span>spotx.studio</span>
+            <img src="../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy">2025 <img src="../element/spotx/icon/copyright.svg" width="16" height="16" alt="©" loading="lazy"> Spotx Studio 版權所有</p>
+      <ul class="site-footer__icons">
+        <li><a href="https://www.instagram.com/spotx_studio" target="_blank" rel="noopener"><img src="../element/spotx/icon/footer-instagram.svg" width="24" height="24" alt="Instagram" loading="lazy"></a></li>
+        <!-- TODO: add the YouTube channel URL -->
+        <li><img src="../element/spotx/icon/footer-youtube.svg" width="24" height="24" alt="YouTube" loading="lazy"></li>
+        <li><a href="https://wa.me/85290602073" target="_blank" rel="noopener"><img src="../element/spotx/icon/footer-whatsapp.svg" width="24" height="24" alt="WhatsApp" loading="lazy"></a></li>
+        <li><a href="https://www.behance.net/034aa08f" target="_blank" rel="noopener" aria-label="Behance"><span class="icon-behance"></span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../js/spotx.js"></script>
+</body>
+</html>

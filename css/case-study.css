@@ -206,38 +206,97 @@
   padding-top: 40px;
 }
 
-.approach__list li {
+/* listOption: default, hover and active */
+.option {
   display: flex;
   align-items: center;
   gap: 24px;
+  width: 100%;
   min-height: 47px;
+  padding: 8px 0;
+  border: 0;
   border-bottom: 1px solid var(--secondary-700);
+  border-radius: 2px;
+  background: none;
   color: var(--secondary-100);
+  font: inherit;
   font-size: var(--subtitle);
   line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color .3s, color .3s, padding .3s;
 }
 
-.approach__list img {
+.option__no {
+  color: var(--secondary-200);
+}
+
+.option::after {
+  content: '';
+  flex: none;
+  width: 24px;
+  height: 24px;
   margin-left: auto;
+  background: var(--secondary-200);
+  -webkit-mask: url(../element/spotx/icon/arrow-top-right.svg) center / contain no-repeat;
+  mask: url(../element/spotx/icon/arrow-top-right.svg) center / contain no-repeat;
+  transition: background-color .3s;
 }
 
-.approach__list .is-active {
-  padding: 0 12px;
+@media (hover: hover) {
+  .option:hover {
+    padding-inline: 8px;
+    background: var(--secondary-800);
+    color: #fff;
+  }
+
+  .option:hover::after {
+    background: var(--primary-500);
+  }
+}
+
+.option:active,
+.option[aria-selected="true"] {
+  padding-inline: 12px;
   border-bottom-color: transparent;
-  border-radius: 2px;
   background: var(--primary-800);
   color: var(--text-brand);
 }
 
-.approach__card {
+.option[aria-selected="true"] .option__no {
+  color: inherit;
+}
+
+.option:active::after,
+.option[aria-selected="true"]::after {
+  background: var(--primary-500);
+}
+
+/* both cards share one cell, so switching never moves the page */
+.approach__panels {
   flex: 0 1 550px;
+  display: grid;
   margin-right: 53px;
+}
+
+.approach__card {
+  grid-area: 1 / 1;
+  min-width: 0;
   padding: 24px 40px;
+  transition: opacity .3s;
+}
+
+.approach__card[hidden] {
+  display: block;
+  visibility: hidden;
+  opacity: 0;
 }
 
 .approach__card img {
   width: 100%;
   height: auto;
+  aspect-ratio: 1210 / 800;
+  object-fit: cover;
   margin-top: 48px;
 }
 
@@ -412,6 +471,8 @@
   --w: 476;
   grid-column: span 4;
   container-type: inline-size;
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
   border-radius: 2px;
   background: var(--secondary-850);
@@ -426,6 +487,7 @@
 .dsys__tile--6 { grid-column: span 6; }
 
 .dsys__art {
+  flex: none;
   position: relative;
   height: 280px;
   overflow: hidden;
@@ -457,6 +519,7 @@
 }
 
 .dsys figcaption {
+  flex: 1;
   position: relative;
   padding: 16px 20px;
   border-top: 1px solid var(--secondary-700);
@@ -515,7 +578,7 @@
   }
 
   .approach__intro,
-  .approach__card {
+  .approach__panels {
     flex: 1 1 0;
     margin-right: 0;
   }
@@ -625,7 +688,7 @@
   }
 
   .approach__intro,
-  .approach__card {
+  .approach__panels {
     flex: none;
   }
 
@@ -634,7 +697,7 @@
     padding-top: 32px;
   }
 
-  .approach__list li {
+  .option {
     gap: 20px;
   }
 
@@ -724,7 +787,7 @@
     gap: 12px 16px;
   }
 
-  .approach__list li {
+  .option {
     font-size: 18px;
   }
 
@@ -803,13 +866,16 @@
     gap: 12px;
   }
 
+  .dsys__tile,
+  .dsys__tile--3,
   .dsys__tile--5,
   .dsys__tile--6 {
     grid-column: 1 / -1;
   }
 
+  /* same proportions as the desktop tile */
   .dsys__art {
-    height: 109px;
+    height: calc(280 * 100cqw / var(--w));
   }
 
   .dsys__tile--5 .dsys__art {

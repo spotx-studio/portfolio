@@ -85,13 +85,26 @@
           <li><a href="web-dev/web-dev.html">Works</a></li>
         </ul>
       </nav>
-      <a class="btn btn--primary btn--icon site-header__contact" href="mailto:gabriel@spotx.studio">
-        Contact
-        <img src="element/spotx/icon/arrow.svg" width="24" height="24" alt="">
-      </a>
-      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-        <span></span><span></span>
-      </button>
+      <div class="site-header__actions">
+        <div class="lang">
+          <button class="lang__toggle" type="button" aria-label="Language: English" aria-expanded="false" aria-controls="lang-menu">
+            <span class="lang__icon" aria-hidden="true"></span>
+            <span>Eng</span>
+            <span class="lang__chevron" aria-hidden="true"></span>
+          </button>
+          <ul class="lang__menu" id="lang-menu">
+            <li><a href="index.html" lang="en" aria-current="true">English</a></li>
+            <li><a href="zh/index.html" lang="zh-Hant">繁體中文</a></li>
+          </ul>
+        </div>
+        <a class="btn btn--primary btn--icon site-header__contact" href="mailto:gabriel@spotx.studio">
+          Contact
+          <img src="element/spotx/icon/arrow.svg" width="24" height="24" alt="">
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -103,17 +116,20 @@
       </h1>
       <div class="hero__stage">
         <div class="hero__visual">
-          <!-- TODO: the design uses a video here; swap the still for a muted looping video when the file is available -->
-          <img src="element/spotx/home/hero.webp" width="500" height="500" alt="" fetchpriority="high">
+          <video autoplay muted loop playsinline width="500" height="500" poster="element/spotx/home/hero.webp" aria-hidden="true">
+            <source src="element/spotx/home/hero.mp4" type="video/mp4">
+          </video>
         </div>
         <div class="hero__info">
           <div class="hero__text">
-            <ul class="audience">
-              <li class="is-active">For anyone</li>
-              <li>Partners</li>
-              <li>Recruiters</li>
-            </ul>
-            <p>I’m Gabriel—your design tour guide, turning raw ideas into slick interfaces and pixel-perfect code. No detours, no drama, just smooth sailing.</p>
+            <div class="audience" role="tablist" aria-label="Who is visiting" data-tabs>
+              <button type="button" role="tab" id="tab-anyone" aria-controls="panel-anyone" aria-selected="true">For anyone</button>
+              <button type="button" role="tab" id="tab-partners" aria-controls="panel-partners" aria-selected="false" tabindex="-1">Partners</button>
+              <button type="button" role="tab" id="tab-recruiters" aria-controls="panel-recruiters" aria-selected="false" tabindex="-1">Recruiters</button>
+            </div>
+            <p id="panel-anyone" role="tabpanel" aria-labelledby="tab-anyone">I’m Gabriel—your design tour guide, turning raw ideas into slick interfaces and pixel-perfect code. No detours, no drama, just smooth sailing.</p>
+            <p id="panel-partners" role="tabpanel" aria-labelledby="tab-partners" hidden>I factor in “technical feasibility” from the very first sketch. I save you endless back-and-forth communication so great products launch on time.</p>
+            <p id="panel-recruiters" role="tabpanel" aria-labelledby="tab-recruiters" hidden>From UX strategy and DesignOps to 1:1 front-end aligned RWD logic, I independently deliver high-quality specs that drastically reduce technical debt.</p>
           </div>
           <div class="toolbox">
             I create with

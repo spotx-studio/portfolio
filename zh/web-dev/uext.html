@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/general.css">
+    <link rel="stylesheet" href="../../css/spotx.css">
+    <link rel="stylesheet" href="../../css/case-study.css">
+        
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="57x57" href="../../apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="../../apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="../../apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="../../apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="../../apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="../../apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="../../apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="../../apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="../../android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="../../favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
+    <link rel="manifest" href="../../manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- SEO -->
+    <title>UEXT 醫療警示儀表板 | Spotx Studio</title>
+    <meta name="description" content="UEXT 案例研究：如何設計一套護理人員一眼就能看懂的醫療警示儀表板。">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DQNH366TFZ"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-DQNH366TFZ');
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&amp;display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html">
+        <img src="../../element/spotx/icon/logo.svg" width="32" height="32" alt="">
+        Spotx Studio
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="主選單">
+        <ul>
+          <li><a href="../index.html">首頁</a></li>
+          <li><a href="../index.html#about">關於</a></li>
+          <li><a href="../../web-dev/chi/web-dev.html" aria-current="true">作品</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <div class="lang">
+          <button class="lang__toggle" type="button" aria-label="語言：繁體中文" aria-expanded="false" aria-controls="lang-menu">
+            <span class="lang__icon" aria-hidden="true"></span>
+            <span>繁中</span>
+            <span class="lang__chevron" aria-hidden="true"></span>
+          </button>
+          <ul class="lang__menu" id="lang-menu">
+            <li><a href="../../web-dev/uext.html" lang="en">English</a></li>
+            <li><a href="uext.html" lang="zh-Hant" aria-current="true">繁體中文</a></li>
+          </ul>
+        </div>
+        <a class="btn btn--primary btn--icon site-header__contact" href="mailto:gabriel@spotx.studio">
+          聯絡
+          <img src="../../element/spotx/icon/arrow.svg" width="24" height="24" alt="">
+        </a>
+        <button class="menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container case" id="main">
+    <section class="case-intro">
+      <div class="case-intro__top">
+        <h1 class="case-intro__title"><span class="line">醫療警示儀表板</span><span class="line">與管理系統</span></h1>
+        <div class="case-intro__side">
+          <p class="case-intro__desc">定稿修正不到 <em>2</em> 次的設計專案。</p>
+          <ul class="tools" aria-label="工具">
+            <li><img src="../../element/spotx/icon/tool-figma.webp" width="96" height="144" alt="">Figma</li>
+            <li><img src="../../element/spotx/icon/tool-html.webp" width="96" height="96" alt="">HTML</li>
+            <li><img src="../../element/spotx/icon/tool-css.webp" width="96" height="136" alt="">CSS</li>
+            <li><img src="../../element/spotx/icon/tool-js.webp" width="96" height="96" alt="">JS</li>
+          </ul>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>客戶</dt><dd>Uneo</dd></div>
+        <div><dt>角色</dt><dd>UI/UX 主導</dd></div>
+        <div><dt>服務</dt><dd>UI/UX 設計、前端開發</dd></div>
+        <div><dt>合作對象</dt><dd>PM、後端工程師</dd></div>
+      </dl>
+      <img class="case-intro__cover" src="../../element/spotx/uext/cover.webp" width="2400" height="2157" alt="以等角視圖排列的 UEXT 儀表板畫面">
+    </section>
+
+    <section id="strategies">
+      <p class="section-label">設計策略</p>
+      <h2 class="section-title">一開始，沒有人清楚該設計什麼</h2>
+      <div class="section-content problems">
+        <article class="card problem">
+          <span class="card__no">1</span>
+          <img class="problem__art" src="../../element/spotx/uext/problem.svg" width="231" height="261" alt="" loading="lazy">
+          <div>
+            <h3 class="card__title">離床反應延遲</h3>
+            <p class="card__text">護理人員缺少即時警示系統，離床事件的反應延遲，提高了病患跌倒的風險。</p>
+          </div>
+        </article>
+        <article class="card problem">
+          <span class="card__no">2</span>
+          <img class="problem__art" src="../../element/spotx/uext/problem.svg" width="231" height="261" alt="" loading="lazy">
+          <div>
+            <h3 class="card__title">監測資料分散</h3>
+            <p class="card__text">壓力與活動資料散落在互不相連的系統中，讓日常監測效率低落又容易出錯。</p>
+          </div>
+        </article>
+        <article class="card problem">
+          <span class="card__no">3</span>
+          <img class="problem__art" src="../../element/spotx/uext/problem.svg" width="231" height="261" alt="" loading="lazy">
+          <div>
+            <h3 class="card__title">工作流程銜接不清</h3>
+            <p class="card__text">現有工具不符合護理人員的實際工作流程，造成多餘步驟，功能也不如預期。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="approach" id="approach">
+      <div class="approach__intro">
+        <p class="section-label">我們的做法</p>
+        <h2 class="section-title">關鍵在於找出真正的需求</h2>
+        <div class="approach__list" role="tablist" aria-label="我們的做法" aria-orientation="vertical" data-tabs>
+          <button class="option" type="button" role="tab" id="tab-tasks" aria-controls="panel-tasks" aria-selected="true"><span class="option__no">1</span>梳理臨床任務</button>
+          <button class="option" type="button" role="tab" id="tab-distance" aria-controls="panel-distance" aria-selected="false" tabindex="-1"><span class="option__no">2</span>定義可讀距離</button>
+        </div>
+      </div>
+      <div class="approach__panels">
+        <article class="card approach__card" id="panel-tasks" role="tabpanel" aria-labelledby="tab-tasks">
+          <span class="card__no">1</span>
+          <h3 class="card__title">使用者任務分析</h3>
+          <p class="card__text">我先梳理不同臨床情境下的使用者路徑，跟利害關係人對齊這個系統該負責什麼、不該負責什麼，才開始畫任何畫面。</p>
+          <img src="../../element/spotx/uext/mission.webp" width="1210" height="800" alt="護理任務與所需功能對照表" loading="lazy">
+        </article>
+        <article class="card approach__card" id="panel-distance" role="tabpanel" aria-labelledby="tab-distance" hidden>
+          <span class="card__no">2</span>
+          <h3 class="card__title">先定義隔著距離「看得清楚」是什麼</h3>
+          <p class="card__text">我先定義了真實的閱讀情境：護理人員經過、距離好幾公尺、只有幾秒鐘。後面所有的取捨，都是拿這個情境去驗證，不是照著功能清單勾選。</p>
+          <img src="../../element/spotx/uext/reading-distance.webp" width="1138" height="630" alt="護理人員在螢幕旁的桌前工作" loading="lazy">
+        </article>
+      </div>
+    </section>
+
+    <section id="styles">
+      <p class="section-label">設計風格與語言</p>
+      <h2 class="section-title"><span class="line">降低視覺刺激，</span> <span class="line">保持簡單乾淨</span></h2>
+      <div class="section-content styles">
+        <article class="card style style--narrow">
+          <span class="card__no">1</span>
+          <div class="style__art">
+            <ul class="palette" aria-label="黑、淺灰、灰與米白"><li></li><li></li><li></li><li></li></ul>
+          </div>
+          <h3 class="card__title">色彩</h3>
+          <p class="card__text">只用極少的顏色，降低認知負擔與視覺刺激。</p>
+        </article>
+        <article class="card style">
+          <span class="card__no">2</span>
+          <div class="style__art style__art--type">
+            <img src="../../element/spotx/uext/typeface.svg" width="768" height="240" alt="Avenir Next 幾何無襯線字體的四種字重" loading="lazy">
+          </div>
+          <h3 class="card__title">字體</h3>
+          <p class="card__text">壓力與活動資料散落在互不相連的系統中，讓日常監測效率低落又容易出錯。</p>
+        </article>
+        <article class="card style">
+          <span class="card__no">3</span>
+          <div class="style__art style__art--dos">
+            <img src="../../element/spotx/uext/dos.webp" width="883" height="490" alt="病患資料卡，有清楚的標題、標籤與一個主要按鈕" loading="lazy">
+          </div>
+          <h3 class="card__title">建議做法</h3>
+          <p class="card__text">現有工具不符合護理人員的實際工作流程，造成多餘步驟，功能也不如預期。</p>
+        </article>
+        <article class="card style style--narrow">
+          <span class="card__no">4</span>
+          <div class="style__art style__art--donts">
+            <img src="../../element/spotx/uext/donts.webp" width="512" height="519" alt="深色卡片，有過大的 96% 數字與裝飾文字" loading="lazy">
+          </div>
+          <h3 class="card__title">避免做法</h3>
+          <p class="card__text">只用極少的顏色，降低認知負擔與視覺刺激。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="iterations">
+      <p class="section-label">迭代與決策</p>
+      <h2 class="section-title">儀表板呈現與優先順序</h2>
+      <div class="section-content iterations">
+        <article class="card iteration">
+          <p class="iteration__no">1/5</p>
+          <h3 class="card__title">我一開始的判斷是錯的</h3>
+          <p class="card__text">第一直覺：把 Uneo 的臥床壓力感測資料放在最顯眼的位置——畢竟這是硬體最擅長的事。</p>
+          <img src="../../element/spotx/uext/iteration-1.webp" width="1550" height="854" alt="早期線稿，每張床卡都塞滿壓力資料" loading="lazy">
+        </article>
+        <article class="card iteration">
+          <p class="iteration__no">2/5</p>
+          <h3 class="card__title">我的判斷 vs. 客戶的直覺</h3>
+          <p class="card__text">我提出這版每張床卡的資訊量太多。客戶想先照原樣試試看——於是先上線，我開始著手驗證這個假設是否成立。</p>
+          <img src="../../element/spotx/uext/iteration-2.webp" width="2000" height="1125" alt="上線版本的熱區圖：注意力停在第一排床號" loading="lazy">
+        </article>
+        <article class="card iteration">
+          <p class="iteration__no">3/5</p>
+          <h3 class="card__title">在真實閱讀距離下測試（二手回饋）</h3>
+          <p class="card__text">把設計投影到電視上，請護理人員站在他們平常會經過的位置看——沒有固定距離、沒有腳本任務。回饋一致：資訊太多、看不清楚。床位號碼是唯一真正重要的東西——其他資訊到床邊都要再確認一次。</p>
+          <img src="../../element/spotx/uext/iteration-3.webp" width="2000" height="1125" alt="護理人員在病房看電視上的儀表板" loading="lazy">
+        </article>
+        <article class="card iteration">
+          <p class="iteration__no">4/5</p>
+          <h3 class="card__title">在真實閱讀距離下測試（二手回饋）</h3>
+          <p class="card__text">把設計投影到電視上，請護理人員站在他們平常會經過的位置看——沒有固定距離、沒有腳本任務。回饋一致：資訊太多、看不清楚。床位號碼是唯一真正重要的東西——其他資訊到床邊都要再確認一次。</p>
+          <img src="../../element/spotx/uext/iteration-4.webp" width="1601" height="900" alt="精簡版的熱區圖：注意力跟著床號移動" loading="lazy">
+        </article>
+        <article class="card iteration">
+          <p class="iteration__no">5/5</p>
+          <h3 class="card__title">最終成果</h3>
+          <p class="card__text">把設計投影到電視上，請護理人員站在他們平常會經過的位置看——沒有固定距離、沒有腳本任務。回饋一致：資訊太多、看不清楚。床位號碼是唯一真正重要的東西——其他資訊到床邊都要再確認一次。</p>
+          <img src="../../element/spotx/uext/iteration-5.webp" width="2000" height="1125" alt="最終儀表板：大字床號，只有需要注意的床位有顏色" loading="lazy">
+        </article>
+      </div>
+    </section>
+
+    <section class="screens" id="screens">
+      <div class="screens__intro">
+        <p class="section-label">主要畫面</p>
+        <h2 class="section-title">精準、乾淨，為護理人員量身打造。</h2>
+        <div class="screens__desc">
+          <!-- TODO: placeholder copy from the design -->
+          <h3 class="card__title">畫面名稱</h3>
+          <p class="card__text">簡短說明這是什麼畫面、為什麼需要它，以及值得一提的設計細節。</p>
+        </div>
+      </div>
+      <div class="screens__view" role="group" aria-label="主要畫面">
+        <div class="screens__track">
+          <button class="screens__item is-active" type="button"><img src="../../element/spotx/uext/screen-1.webp" width="1512" height="998" alt="病患資料與警報設定" loading="lazy"></button>
+          <button class="screens__item" type="button"><img src="../../element/spotx/uext/screen-2.webp" width="1451" height="887" alt="裝置設定" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="design-system">
+      <p class="section-label">設計系統與交付</p>
+      <h2 class="section-title">以程式碼 token 打造可擴充的設計系統</h2>
+      <div class="section-content dsys">
+        <figure class="dsys__tile dsys__tile--5">
+          <div class="dsys__art">
+            <img class="is-cover" src="../../element/spotx/uext/system-variables.webp" width="1074" height="800" alt="" loading="lazy">
+          </div>
+          <figcaption>基礎變數 → 語意變數</figcaption>
+        </figure>
+        <figure class="dsys__tile dsys__tile--6">
+          <div class="dsys__art">
+            <img class="is-cover" src="../../element/spotx/uext/system-interaction.webp" width="1074" height="854" alt="" loading="lazy">
+          </div>
+          <figcaption>互動與極端情境指南</figcaption>
+        </figure>
+        <figure class="dsys__tile">
+          <div class="dsys__art">
+            <img src="../../element/spotx/uext/system-grid.webp" width="736" height="544" alt="" style="--iw: 368" loading="lazy">
+          </div>
+          <figcaption>網格系統</figcaption>
+        </figure>
+        <figure class="dsys__tile dsys__tile--3">
+          <div class="dsys__art">
+            <img src="../../element/spotx/uext/system-typography.webp" width="656" height="620" alt="" style="--iw: 328" loading="lazy">
+          </div>
+          <figcaption>字體</figcaption>
+        </figure>
+        <figure class="dsys__tile">
+          <div class="dsys__art">
+            <img src="../../element/spotx/uext/system-spacing.webp" width="736" height="544" alt="" style="--iw: 368" loading="lazy">
+          </div>
+          <figcaption>間距</figcaption>
+        </figure>
+        <figure class="dsys__tile">
+          <div class="dsys__art">
+            <img src="../../element/spotx/uext/system-buttons.webp" width="904" height="620" alt="" style="--iw: 452" loading="lazy">
+            <img src="../../element/spotx/uext/system-buttons-panel.webp" width="290" height="234" alt="" style="--iw: 145; --x: 237; --y: 154" loading="lazy">
+          </div>
+          <figcaption>按鈕</figcaption>
+        </figure>
+        <figure class="dsys__tile">
+          <div class="dsys__art">
+            <img src="../../element/spotx/uext/system-dropdown.webp" width="736" height="544" alt="" style="--iw: 368" loading="lazy">
+            <img src="../../element/spotx/uext/system-dropdown-panel.webp" width="290" height="274" alt="" style="--iw: 145; --x: 233.67; --y: 133" loading="lazy">
+          </div>
+          <figcaption>下拉選單</figcaption>
+        </figure>
+        <figure class="dsys__tile dsys__tile--3">
+          <div class="dsys__art">
+            <img src="../../element/spotx/uext/system-modals.webp" width="657" height="544" alt="" style="--iw: 328.5" loading="lazy">
+            <img src="../../element/spotx/uext/system-modals-panel.webp" width="238" height="274" alt="" style="--iw: 119; --x: 233.33; --y: 133" loading="lazy">
+          </div>
+          <figcaption>互動視窗</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="social" id="contact">
+      <div class="social__heading">
+        <h2 class="social__title">聯絡與社群</h2>
+        <p class="social__sub">追蹤我的最新動態 =)</p>
+      </div>
+      <ul class="social__links">
+        <li>
+          <a class="social__link" href="https://www.instagram.com/spotx_studio" target="_blank" rel="noopener">
+            <img src="../../element/spotx/icon/social-instagram.svg" width="40" height="40" alt="Instagram" loading="lazy">
+            <span>spotx_studio</span>
+            <img src="../../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="social__link" href="mailto:gabriel@spotx.studio">
+            <img src="../../element/spotx/icon/social-gmail.svg" width="40" height="40" alt="Email" loading="lazy">
+            <span>gabriel@spotx.studio</span>
+            <img src="../../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a class="social__link" href="https://www.behance.net/034aa08f" target="_blank" rel="noopener">
+            <img src="../../element/spotx/icon/social-behance.svg" width="40" height="40" alt="Behance" loading="lazy">
+            <span>spotx.studio</span>
+            <img src="../../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </a>
+        </li>
+        <!-- TODO: add the YouTube channel URL (turn this div into a link) -->
+        <li>
+          <div class="social__link">
+            <img src="../../element/spotx/icon/social-youtube.svg" width="40" height="40" alt="YouTube" loading="lazy">
+            <span>spotx.studio</span>
+            <img src="../../element/spotx/icon/arrow-grey.svg" width="24" height="24" alt="" loading="lazy">
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy">2025 <img src="../../element/spotx/icon/copyright.svg" width="16" height="16" alt="©" loading="lazy"> Spotx Studio 版權所有</p>
+      <ul class="site-footer__icons">
+        <li><a href="https://www.instagram.com/spotx_studio" target="_blank" rel="noopener"><img src="../../element/spotx/icon/footer-instagram.svg" width="24" height="24" alt="Instagram" loading="lazy"></a></li>
+        <!-- TODO: add the YouTube channel URL -->
+        <li><img src="../../element/spotx/icon/footer-youtube.svg" width="24" height="24" alt="YouTube" loading="lazy"></li>
+        <li><a href="https://wa.me/85290602073" target="_blank" rel="noopener"><img src="../../element/spotx/icon/footer-whatsapp.svg" width="24" height="24" alt="WhatsApp" loading="lazy"></a></li>
+        <li><a href="https://www.behance.net/034aa08f" target="_blank" rel="noopener" aria-label="Behance"><span class="icon-behance"></span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../../js/spotx.js"></script>
+</body>
+</html>

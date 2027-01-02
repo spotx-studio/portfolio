@@ -58,13 +58,26 @@
           <li><a href="web-dev.html" aria-current="true">Works</a></li>
         </ul>
       </nav>
-      <a class="btn btn--primary btn--icon site-header__contact" href="mailto:gabriel@spotx.studio">
-        Contact
-        <img src="../element/spotx/icon/arrow.svg" width="24" height="24" alt="">
-      </a>
-      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-        <span></span><span></span>
-      </button>
+      <div class="site-header__actions">
+        <div class="lang">
+          <button class="lang__toggle" type="button" aria-label="Language: English" aria-expanded="false" aria-controls="lang-menu">
+            <span class="lang__icon" aria-hidden="true"></span>
+            <span>Eng</span>
+            <span class="lang__chevron" aria-hidden="true"></span>
+          </button>
+          <ul class="lang__menu" id="lang-menu">
+            <li><a href="uext.html" lang="en" aria-current="true">English</a></li>
+            <li><a href="../zh/web-dev/uext.html" lang="zh-Hant">繁體中文</a></li>
+          </ul>
+        </div>
+        <a class="btn btn--primary btn--icon site-header__contact" href="mailto:gabriel@spotx.studio">
+          Contact
+          <img src="../element/spotx/icon/arrow.svg" width="24" height="24" alt="">
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -126,17 +139,25 @@
       <div class="approach__intro">
         <p class="section-label">Our Approach</p>
         <h2 class="section-title">The key is to locate the real needs</h2>
-        <ol class="approach__list">
-          <li class="is-active"><span>1</span>Mapping Clinical Tasks<img src="../element/spotx/icon/arrow-top-right-active.svg" width="24" height="24" alt="" loading="lazy"></li>
-          <li><span>2</span>Defining Readable Distance<img src="../element/spotx/icon/arrow-top-right.svg" width="24" height="24" alt="" loading="lazy"></li>
-        </ol>
+        <div class="approach__list" role="tablist" aria-label="Our approach" aria-orientation="vertical" data-tabs>
+          <button class="option" type="button" role="tab" id="tab-tasks" aria-controls="panel-tasks" aria-selected="true"><span class="option__no">1</span>Mapping Clinical Tasks</button>
+          <button class="option" type="button" role="tab" id="tab-distance" aria-controls="panel-distance" aria-selected="false" tabindex="-1"><span class="option__no">2</span>Defining Readable Distance</button>
+        </div>
       </div>
-      <article class="card approach__card">
-        <span class="card__no">1</span>
-        <h3 class="card__title">User Mission Analysis</h3>
-        <p class="card__text">I mapped user journeys across clinical scenarios first, aligning stakeholders on what the system was and wasn’t responsible for before any screen was designed.</p>
-        <img src="../element/spotx/uext/mission.webp" width="1210" height="800" alt="Table of nurse tasks and the features each task needs" loading="lazy">
-      </article>
+      <div class="approach__panels">
+        <article class="card approach__card" id="panel-tasks" role="tabpanel" aria-labelledby="tab-tasks">
+          <span class="card__no">1</span>
+          <h3 class="card__title">User Mission Analysis</h3>
+          <p class="card__text">I mapped user journeys across clinical scenarios first, aligning stakeholders on what the system was and wasn’t responsible for before any screen was designed.</p>
+          <img src="../element/spotx/uext/mission.webp" width="1210" height="800" alt="Table of nurse tasks and the features each task needs" loading="lazy">
+        </article>
+        <article class="card approach__card" id="panel-distance" role="tabpanel" aria-labelledby="tab-distance" hidden>
+          <span class="card__no">2</span>
+          <h3 class="card__title">Defining “Clear” for a Screen Read at a Distance</h3>
+          <p class="card__text">I defined the real reading condition: a nurse walking past, several metres away, a few seconds. Everything downstream was tested against that, not a checklist.</p>
+          <img src="../element/spotx/uext/reading-distance.webp" width="1138" height="630" alt="A nurse working at a desk with a monitor beside them" loading="lazy">
+        </article>
+      </div>
     </section>
 
     <section id="styles">
